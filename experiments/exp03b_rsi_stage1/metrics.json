@@ -1,0 +1,47 @@
+{
+  "history": [
+    {
+      "round": 0,
+      "discovered_verified_hard": 0,
+      "discovery_rate_pct": 0.0,
+      "id_T6": 95.5,
+      "ood_T6": 20.2,
+      "ood_T12": 25.6,
+      "ood_T24": 26.6,
+      "elapsed_sec": 84.9
+    },
+    {
+      "round": 1,
+      "discovered_verified_hard": 2236,
+      "total_self_play_bank": 2236,
+      "discovery_rate_pct": 55.9,
+      "id_T6": 95.7,
+      "ood_T6": 38.4,
+      "ood_T12": 47.6,
+      "ood_T24": 47.9,
+      "elapsed_sec": 46.4
+    },
+    {
+      "round": 2,
+      "discovered_verified_hard": 3175,
+      "total_self_play_bank": 5411,
+      "discovery_rate_pct": 79.38,
+      "id_T6": 95.8,
+      "ood_T6": 50.2,
+      "ood_T12": 61.7,
+      "ood_T24": 62.1,
+      "elapsed_sec": 45.7
+    },
+    {
+      "round": 3,
+      "discovered_verified_hard": 3726,
+      "total_self_play_bank": 9137,
+      "discovery_rate_pct": 93.15,
+      "id_T6": 96.7,
+      "ood_T6": 53.8,
+      "ood_T12": 64.6,
+      "ood_T24": 64.8,
+      "elapsed_sec": 43.8
+    }
+  ]
+}

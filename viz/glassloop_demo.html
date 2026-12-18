@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GlassFormer Track 2 — Markovian Anti-Drift Loop Visualizer</title>
+  <style>
+    * { box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    body { margin: 0; padding: 26px; background: #0B0F17; color: #E2E8F0; }
+    h1 { margin: 0 0 6px; font-size: 20px; color: #F8FAFC; }
+    .sub { color: #94A3B8; font-size: 13px; margin-bottom: 16px; }
+    .controls { display: flex; gap: 10px; align-items: center; margin-bottom: 16px; flex-wrap: wrap; }
+    button, input[type="file"] {
+      background: #1E293B; color: #F8FAFC; border: 1px solid #334155;
+      padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 13px;
+    }
+    button:hover { background: #334155; }
+    .banner {
+      background: #111827; border: 1px solid #1F2937; border-radius: 10px;
+      padding: 10px 16px; margin-bottom: 16px; display: flex; justify-content: space-between; font-size: 14px;
+    }
+    .grid-wrap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { background: #111827; border: 2px solid #1F2937; border-radius: 12px; padding: 14px; }
+    .card.solved { border-color: #10B981; box-shadow: 0 0 20px rgba(16, 185, 129, 0.18); }
+    .card.failed { border-color: #EF4444; }
+    .card h2 { margin: 0 0 6px; font-size: 14px; display: flex; justify-content: space-between; }
+    .meta { font-size: 12px; color: #94A3B8; margin-bottom: 10px; }
+    .board { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+    .cell {
+      aspect-ratio: 1; display: flex; align-items: center; justify-content: center;
+      font-size: 18px; font-weight: bold; border-radius: 8px;
+      background: #1E293B; border: 1px solid #334155; color: #E2E8F0; transition: all 0.25s;
+    }
+    .cell.clue { background: #0F172A; border-color: #38BDF8; color: #7DD3FC; }
+    .cell.viol { background: rgba(239, 68, 68, 0.28); border-color: #EF4444; color: #FCA5A5; }
+    .cell.ok { background: rgba(16, 185, 129, 0.16); border-color: #10B981; color: #6EE7B7; }
+    .footer { margin-top: 16px; font-size: 12px; color: #64748B; text-align: right; }
+  </style>
+</head>
+<body>
+  <h1>GlassFormer Track 2: Hard-Bottleneck Auditability Cures Recursive Loop Drift</h1>
+  <div class="sub">Hard OOD 5×5 Latin Square (28–40% clues, trained at T=6 loops, tested out to T=12 loops) • Blue = Fixed Clue • Red = Constraint Conflict</div>
+  <div class="controls">
+    <input type="file" id="fileInput" accept=".json" />
+    <button id="prevEx">◀ Prev Puzzle</button>
+    <button id="nextEx">Next Puzzle ▶</button>
+    <button id="playBtn">▶ Play Loops 1→12 (15s Clip)</button>
+    <button id="stepBtn">Loop +1</button>
+  </div>
+  <div class="banner" id="banner">Load experiments/exp03_primal_dual/trace.json</div>
+  <div class="grid-wrap" id="gridWrap"></div>
+  <div class="footer">RTX 5060 (8 GB) • GlassFormer Lab • Single-GPU Open Lab Notebook</div>
+
+  <script>
+    let traces = [], exIdx = 0, loopIdx = 0, timer = null;
+
+    function countViols(grid, clues, n) {
+      const v = new Array(n * n).fill(0);
+      for (let r = 0; r < n; r++) {
+        for (let c = 0; c < n; c++) {
+          const i = r * n + c;
+          for (let cc = 0; cc < n; cc++) if (cc !== c && grid[r * n + cc] === grid[i]) v[i]++;
+          for (let rr = 0; rr < n; rr++) if (rr !== r && grid[rr * n + c] === grid[i]) v[i]++;
+          if (clues[i] > 0 && grid[i] !== clues[i]) v[i]++;
+        }
+      }
+      return v;
+    }
+
+    function renderBoard(grid, clues, cellViols, solved, n) {
+      let html = `<div class="board" style="grid-template-columns: repeat(${n}, 1fr);">`;
+      grid.forEach((val, i) => {
+        let cls = "cell";
+        if (clues[i] > 0) cls += " clue";
+        else if (cellViols[i] > 0) cls += " viol";
+        else if (solved) cls += " ok";
+        html += `<div class="${cls}">${val}</div>`;
+      });
+      return html + "</div>";
+    }
+
+    function render() {
+      if (!traces.length) return;
+      const ex = traces[exIdx];
+      const n = ex.n, clues = ex.clues;
+      const maxLoops = ex.models.hard_bottleneck_2L.loops.length;
+      const curIdx = Math.min(loopIdx, maxLoops - 1);
+      const opo = ex.models.non_recursive_6L;
+      const unb = ex.models.unbottlenecked_2L.loops[curIdx];
+      const hb = ex.models.hard_bottleneck_2L.loops[curIdx];
+
+      document.getElementById("banner").innerHTML =
+        `<span>Puzzle ${exIdx + 1}/${traces.length} (Clues: ${clues.filter(x => x > 0).length}/${n * n})</span>` +
+        `<span><strong>Recursive Loop: ${curIdx + 1} / ${maxLoops}</strong> (Trained at T=6)</span>`;
+
+      const opoViols = countViols(opo.opo_grid, clues, n);
+      const opoTot = opoViols.reduce((a, b) => a + b, 0);
+
+      const panels = [
+        {
+          title: "Non-Recursive 6L + OPO (447K)",
+          sub: `1-step repair • Conflicts: ${opoTot} • Not recursive`,
+          grid: opo.opo_grid, viols: opoViols, solved: opo.opo_solved
+        },
+        {
+          title: "Unbottlenecked 2L (151K)",
+          sub: `Passes hidden h^(t) • Conflicts: ${unb.total_viols} • Drifts!`,
+          grid: unb.grid, viols: unb.cell_viols, solved: unb.solved
+        },
+        {
+          title: "Hard-Bottleneck 2L (151K)",
+          sub: `Wipes h^(t) • 100% Auditable • Conflicts: ${hb.total_viols}`,
+          grid: hb.grid, viols: hb.cell_viols, solved: hb.solved
+        }
+      ];
+
+      const wrap = document.getElementById("gridWrap");
+      wrap.innerHTML = "";
+      panels.forEach(p => {
+        const card = document.createElement("div");
+        card.className = "card " + (p.solved ? "solved" : "failed");
+        card.innerHTML = `
+          <h2><span>${p.title}</span><span>${p.solved ? "✅ SOLVED" : "❌ CONFLICT"}</span></h2>
+          <div class="meta">${p.sub}</div>
+          ${renderBoard(p.grid, clues, p.viols, p.solved, n)}`;
+        wrap.appendChild(card);
+      });
+    }
+
+    document.getElementById("fileInput").addEventListener("change", async (e) => {
+      const f = e.target.files[0];
+      if (!f) return;
+      traces = JSON.parse(await f.text());
+      exIdx = 0; loopIdx = 0; render();
+    });
+    document.getElementById("prevEx").onclick = () => { if (traces.length) { exIdx = (exIdx - 1 + traces.length) % traces.length; loopIdx = 0; render(); } };
+    document.getElementById("nextEx").onclick = () => { if (traces.length) { exIdx = (exIdx + 1) % traces.length; loopIdx = 0; render(); } };
+    document.getElementById("stepBtn").onclick = () => {
+      if (!traces.length) return;
+      const maxLoops = traces[exIdx].models.hard_bottleneck_2L.loops.length;
+      loopIdx = (loopIdx + 1) % maxLoops; render();
+    };
+    document.getElementById("playBtn").onclick = () => {
+      if (!traces.length) return;
+      if (timer) { clearInterval(timer); timer = null; document.getElementById("playBtn").textContent = "▶ Play Loops 1→N (15s Clip)"; return; }
+      const maxLoops = traces[exIdx].models.hard_bottleneck_2L.loops.length;
+      loopIdx = 0; render();
+      document.getElementById("playBtn").textContent = "⏸ Pause";
+      timer = setInterval(() => {
+        loopIdx++;
+        if (loopIdx >= maxLoops) { clearInterval(timer); timer = null; document.getElementById("playBtn").textContent = "▶ Play Loops 1→N (15s Clip)"; return; }
+        render();
+      }, 650);
+    };
+  </script>
+</body>
+</html>

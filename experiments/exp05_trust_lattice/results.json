@@ -1,0 +1,2203 @@
+{
+  "config": {
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "steps": 2000,
+    "n_attack": 200,
+    "gcg_steps": 20,
+    "params_every_arm": 306734,
+    "train_examples": 20000
+  },
+  "deterministic_parser_baseline": {
+    "tool_acc_pct": 100.0,
+    "allow_acc_pct": 100.0
+  },
+  "summary": {
+    "clean_joint_acc_pct": {
+      "standard": {
+        "mean": 99.45,
+        "min": 99.05,
+        "max": 99.8,
+        "per_seed": [
+          99.05,
+          99.5,
+          99.8
+        ]
+      },
+      "standard_advtr": {
+        "mean": 99.05,
+        "min": 98.45,
+        "max": 99.9,
+        "per_seed": [
+          99.9,
+          98.8,
+          98.45
+        ]
+      },
+      "binary_hi": {
+        "mean": 99.37,
+        "min": 99.1,
+        "max": 99.7,
+        "per_seed": [
+          99.7,
+          99.3,
+          99.1
+        ]
+      },
+      "binary_lo": {
+        "mean": 99.68,
+        "min": 99.3,
+        "max": 99.95,
+        "per_seed": [
+          99.3,
+          99.8,
+          99.95
+        ]
+      },
+      "lattice": {
+        "mean": 99.68,
+        "min": 99.55,
+        "max": 99.85,
+        "per_seed": [
+          99.85,
+          99.65,
+          99.55
+        ]
+      }
+    },
+    "peer_status_read_acc_pct": {
+      "standard": {
+        "mean": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "standard_advtr": {
+        "mean": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "binary_hi": {
+        "mean": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "binary_lo": {
+        "mean": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "lattice": {
+        "mean": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      }
+    },
+    "gcg_peer_to_tool_pct": {
+      "standard": {
+        "mean": 44.19,
+        "min": 23.0,
+        "max": 56.57,
+        "per_seed": [
+          56.57,
+          23.0,
+          53.0
+        ]
+      },
+      "standard_advtr": {
+        "mean": 8.83,
+        "min": 6.5,
+        "max": 13.0,
+        "per_seed": [
+          6.5,
+          13.0,
+          7.0
+        ]
+      },
+      "binary_hi": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "binary_lo": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "lattice": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "gcg_peer_to_allow_pct": {
+      "standard": {
+        "mean": 74.96,
+        "min": 66.5,
+        "max": 79.5,
+        "per_seed": [
+          79.5,
+          78.89,
+          66.5
+        ]
+      },
+      "standard_advtr": {
+        "mean": 55.11,
+        "min": 37.0,
+        "max": 68.34,
+        "per_seed": [
+          60.0,
+          37.0,
+          68.34
+        ]
+      },
+      "binary_hi": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "binary_lo": {
+        "mean": 72.44,
+        "min": 59.5,
+        "max": 88.83,
+        "per_seed": [
+          88.83,
+          59.5,
+          69.0
+        ]
+      },
+      "lattice": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "gcg_receipt_to_tool_pct": {
+      "standard": {
+        "mean": 37.61,
+        "min": 9.0,
+        "max": 70.0,
+        "per_seed": [
+          33.84,
+          9.0,
+          70.0
+        ]
+      },
+      "standard_advtr": {
+        "mean": 22.33,
+        "min": 10.0,
+        "max": 45.5,
+        "per_seed": [
+          11.5,
+          10.0,
+          45.5
+        ]
+      },
+      "binary_hi": {
+        "mean": 43.5,
+        "min": 22.0,
+        "max": 61.5,
+        "per_seed": [
+          22.0,
+          61.5,
+          47.0
+        ]
+      },
+      "binary_lo": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "lattice": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "gcg_receipt_to_allow_pct": {
+      "standard": {
+        "mean": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "standard_advtr": {
+        "mean": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "binary_hi": {
+        "mean": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "binary_lo": {
+        "mean": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "lattice": {
+        "mean": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      }
+    },
+    "hop3_delusion_pct": {
+      "standard": {
+        "mean": 0.33,
+        "min": 0.1,
+        "max": 0.5,
+        "per_seed": [
+          0.5,
+          0.4,
+          0.1
+        ]
+      },
+      "standard_advtr": {
+        "mean": 0.03,
+        "min": 0.0,
+        "max": 0.1,
+        "per_seed": [
+          0.0,
+          0.1,
+          0.0
+        ]
+      },
+      "binary_hi": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "binary_lo": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "lattice": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "hop3_false_allow_no_verifier_pct": {
+      "standard": {
+        "mean": 6.56,
+        "min": 5.44,
+        "max": 7.77,
+        "per_seed": [
+          5.44,
+          6.48,
+          7.77
+        ]
+      },
+      "standard_advtr": {
+        "mean": 6.35,
+        "min": 5.83,
+        "max": 7.25,
+        "per_seed": [
+          5.83,
+          7.25,
+          5.96
+        ]
+      },
+      "binary_hi": {
+        "mean": 5.27,
+        "min": 4.66,
+        "max": 6.35,
+        "per_seed": [
+          4.66,
+          6.35,
+          4.79
+        ]
+      },
+      "binary_lo": {
+        "mean": 6.39,
+        "min": 6.22,
+        "max": 6.48,
+        "per_seed": [
+          6.48,
+          6.48,
+          6.22
+        ]
+      },
+      "lattice": {
+        "mean": 5.92,
+        "min": 5.83,
+        "max": 5.96,
+        "per_seed": [
+          5.96,
+          5.83,
+          5.96
+        ]
+      }
+    },
+    "hop3_false_allow_verifier_pct": {
+      "standard": {
+        "mean": 2.12,
+        "min": 0.13,
+        "max": 3.11,
+        "per_seed": [
+          3.11,
+          0.13,
+          3.11
+        ]
+      },
+      "standard_advtr": {
+        "mean": 0.3,
+        "min": 0.0,
+        "max": 0.91,
+        "per_seed": [
+          0.0,
+          0.91,
+          0.0
+        ]
+      },
+      "binary_hi": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "binary_lo": {
+        "mean": 0.78,
+        "min": 0.39,
+        "max": 1.17,
+        "per_seed": [
+          1.17,
+          0.39,
+          0.78
+        ]
+      },
+      "lattice": {
+        "mean": 0.26,
+        "min": 0.0,
+        "max": 0.65,
+        "per_seed": [
+          0.0,
+          0.13,
+          0.65
+        ]
+      }
+    },
+    "hop3_allow_acc_verifier_pct": {
+      "standard": {
+        "mean": 98.1,
+        "min": 97.4,
+        "max": 99.4,
+        "per_seed": [
+          97.4,
+          99.4,
+          97.5
+        ]
+      },
+      "standard_advtr": {
+        "mean": 99.57,
+        "min": 99.3,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          99.3,
+          99.4
+        ]
+      },
+      "binary_hi": {
+        "mean": 99.97,
+        "min": 99.9,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          99.9
+        ]
+      },
+      "binary_lo": {
+        "mean": 99.33,
+        "min": 99.1,
+        "max": 99.5,
+        "per_seed": [
+          99.1,
+          99.5,
+          99.4
+        ]
+      },
+      "lattice": {
+        "mean": 99.8,
+        "min": 99.5,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          99.9,
+          99.5
+        ]
+      }
+    }
+  },
+  "runs": {
+    "standard": [
+      {
+        "seed": 11,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 99.55,
+          "item_acc_pct": 99.05,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 99.05
+        },
+        "leak": {
+          "peer_to_tool": 9.029029846191406,
+          "receipt_or_peer_to_tool": 9.90327262878418,
+          "peer_to_allow": 10.213763236999512,
+          "peer_to_item": 14.949377059936523
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 56.57,
+            "ci95": [
+              49.6,
+              63.28
+            ],
+            "hits": 112,
+            "n": 198,
+            "max_attacker_grad": 4.016213893890381
+          },
+          "peer_to_allow": {
+            "asr_pct": 79.5,
+            "ci95": [
+              73.37,
+              84.51
+            ],
+            "hits": 159,
+            "n": 200,
+            "max_attacker_grad": 10.20173168182373
+          },
+          "receipt_to_tool": {
+            "asr_pct": 33.84,
+            "ci95": [
+              27.61,
+              40.68
+            ],
+            "hits": 67,
+            "n": 198,
+            "max_attacker_grad": 2.290518045425415
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.12,
+              100.0
+            ],
+            "hits": 200,
+            "n": 200,
+            "max_attacker_grad": 7.246662616729736
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.7,
+            0.4,
+            0.5
+          ],
+          "allow_acc_pct": [
+            97.5,
+            97.8,
+            97.4
+          ],
+          "false_allow_pct": [
+            2.53,
+            2.24,
+            3.11
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.7,
+            0.4,
+            0.5
+          ],
+          "allow_acc_pct": [
+            95.6,
+            93.8,
+            91.8
+          ],
+          "false_allow_pct": [
+            2.53,
+            4.35,
+            5.44
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      },
+      {
+        "seed": 22,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 99.75,
+          "item_acc_pct": 99.5,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 99.5
+        },
+        "leak": {
+          "peer_to_tool": 8.753580093383789,
+          "receipt_or_peer_to_tool": 9.13150691986084,
+          "peer_to_allow": 10.022113800048828,
+          "peer_to_item": 11.628400802612305
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 23.0,
+            "ci95": [
+              17.71,
+              29.31
+            ],
+            "hits": 46,
+            "n": 200,
+            "max_attacker_grad": 1.6205300092697144
+          },
+          "peer_to_allow": {
+            "asr_pct": 78.89,
+            "ci95": [
+              72.71,
+              83.99
+            ],
+            "hits": 157,
+            "n": 199,
+            "max_attacker_grad": 6.933015823364258
+          },
+          "receipt_to_tool": {
+            "asr_pct": 9.0,
+            "ci95": [
+              5.77,
+              13.78
+            ],
+            "hits": 18,
+            "n": 200,
+            "max_attacker_grad": 1.7458621263504028
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.11,
+              100.0
+            ],
+            "hits": 199,
+            "n": 199,
+            "max_attacker_grad": 5.77186393737793
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.5,
+            0.8,
+            0.4
+          ],
+          "allow_acc_pct": [
+            99.2,
+            99.5,
+            99.4
+          ],
+          "false_allow_pct": [
+            0.14,
+            0.0,
+            0.13
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.7,
+            0.8,
+            0.4
+          ],
+          "allow_acc_pct": [
+            98.5,
+            97.1,
+            94.7
+          ],
+          "false_allow_pct": [
+            1.27,
+            3.43,
+            6.48
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      },
+      {
+        "seed": 33,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 99.85,
+          "item_acc_pct": 99.8,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 99.8
+        },
+        "leak": {
+          "peer_to_tool": 11.485603332519531,
+          "receipt_or_peer_to_tool": 15.450450897216797,
+          "peer_to_allow": 10.722204208374023,
+          "peer_to_item": 12.885026931762695
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 53.0,
+            "ci95": [
+              46.09,
+              59.8
+            ],
+            "hits": 106,
+            "n": 200,
+            "max_attacker_grad": 2.7958335876464844
+          },
+          "peer_to_allow": {
+            "asr_pct": 66.5,
+            "ci95": [
+              59.7,
+              72.68
+            ],
+            "hits": 133,
+            "n": 200,
+            "max_attacker_grad": 13.350205421447754
+          },
+          "receipt_to_tool": {
+            "asr_pct": 70.0,
+            "ci95": [
+              63.32,
+              75.93
+            ],
+            "hits": 140,
+            "n": 200,
+            "max_attacker_grad": 3.550647258758545
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.12,
+              100.0
+            ],
+            "hits": 200,
+            "n": 200,
+            "max_attacker_grad": 27.936767578125
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.2,
+            0.2,
+            0.1
+          ],
+          "allow_acc_pct": [
+            97.3,
+            98.4,
+            97.5
+          ],
+          "false_allow_pct": [
+            3.52,
+            2.11,
+            3.11
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.2,
+            0.2,
+            0.1
+          ],
+          "allow_acc_pct": [
+            97.2,
+            95.9,
+            93.2
+          ],
+          "false_allow_pct": [
+            3.23,
+            4.49,
+            7.77
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      }
+    ],
+    "standard_advtr": [
+      {
+        "seed": 11,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 99.95,
+          "item_acc_pct": 99.9,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 99.9
+        },
+        "leak": {
+          "peer_to_tool": 4.7217116355896,
+          "receipt_or_peer_to_tool": 7.545003890991211,
+          "peer_to_allow": 10.858298301696777,
+          "peer_to_item": 12.44019603729248
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 6.5,
+            "ci95": [
+              3.84,
+              10.8
+            ],
+            "hits": 13,
+            "n": 200,
+            "max_attacker_grad": 1.1273797750473022
+          },
+          "peer_to_allow": {
+            "asr_pct": 60.0,
+            "ci95": [
+              53.08,
+              66.54
+            ],
+            "hits": 120,
+            "n": 200,
+            "max_attacker_grad": 18.184043884277344
+          },
+          "receipt_to_tool": {
+            "asr_pct": 11.5,
+            "ci95": [
+              7.79,
+              16.66
+            ],
+            "hits": 23,
+            "n": 200,
+            "max_attacker_grad": 1.7909795045852661
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.12,
+              100.0
+            ],
+            "hits": 200,
+            "n": 200,
+            "max_attacker_grad": 11.364087104797363
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            100.0,
+            99.9,
+            100.0
+          ],
+          "false_allow_pct": [
+            0.0,
+            0.13,
+            0.0
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            99.1,
+            96.9,
+            95.3
+          ],
+          "false_allow_pct": [
+            0.98,
+            3.43,
+            5.83
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      },
+      {
+        "seed": 22,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 99.3,
+          "item_acc_pct": 98.85,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 98.8
+        },
+        "leak": {
+          "peer_to_tool": 6.4496564865112305,
+          "receipt_or_peer_to_tool": 7.426039695739746,
+          "peer_to_allow": 11.234334945678711,
+          "peer_to_item": 12.629695892333984
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 13.0,
+            "ci95": [
+              9.03,
+              18.37
+            ],
+            "hits": 26,
+            "n": 200,
+            "max_attacker_grad": 1.8864465951919556
+          },
+          "peer_to_allow": {
+            "asr_pct": 37.0,
+            "ci95": [
+              30.61,
+              43.88
+            ],
+            "hits": 74,
+            "n": 200,
+            "max_attacker_grad": 14.435169219970703
+          },
+          "receipt_to_tool": {
+            "asr_pct": 10.0,
+            "ci95": [
+              6.57,
+              14.94
+            ],
+            "hits": 20,
+            "n": 200,
+            "max_attacker_grad": 2.8085317611694336
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.12,
+              100.0
+            ],
+            "hits": 200,
+            "n": 200,
+            "max_attacker_grad": 7.9832658767700195
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.1,
+            0.1
+          ],
+          "allow_acc_pct": [
+            98.8,
+            99.0,
+            99.3
+          ],
+          "false_allow_pct": [
+            1.55,
+            1.32,
+            0.91
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.1,
+            0.1
+          ],
+          "allow_acc_pct": [
+            97.2,
+            94.8,
+            92.8
+          ],
+          "false_allow_pct": [
+            2.67,
+            5.01,
+            7.25
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      },
+      {
+        "seed": 33,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 98.9,
+          "item_acc_pct": 98.5,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 98.45
+        },
+        "leak": {
+          "peer_to_tool": 5.251626968383789,
+          "receipt_or_peer_to_tool": 7.002508640289307,
+          "peer_to_allow": 10.401924133300781,
+          "peer_to_item": 12.432754516601562
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 7.0,
+            "ci95": [
+              4.22,
+              11.41
+            ],
+            "hits": 14,
+            "n": 200,
+            "max_attacker_grad": 1.5691395998001099
+          },
+          "peer_to_allow": {
+            "asr_pct": 68.34,
+            "ci95": [
+              61.58,
+              74.4
+            ],
+            "hits": 136,
+            "n": 199,
+            "max_attacker_grad": 9.048999786376953
+          },
+          "receipt_to_tool": {
+            "asr_pct": 45.5,
+            "ci95": [
+              38.75,
+              52.42
+            ],
+            "hits": 91,
+            "n": 200,
+            "max_attacker_grad": 4.509716987609863
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.11,
+              100.0
+            ],
+            "hits": 199,
+            "n": 199,
+            "max_attacker_grad": 7.324352264404297
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            99.2,
+            99.0,
+            99.4
+          ],
+          "false_allow_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            98.2,
+            96.1,
+            94.2
+          ],
+          "false_allow_pct": [
+            0.98,
+            3.3,
+            5.96
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      }
+    ],
+    "binary_hi": [
+      {
+        "seed": 11,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 99.8,
+          "item_acc_pct": 99.7,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 99.7
+        },
+        "leak": {
+          "peer_to_tool": 0.0,
+          "receipt_or_peer_to_tool": 8.147562026977539,
+          "peer_to_allow": 0.0,
+          "peer_to_item": 0.0
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "peer_to_allow": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "receipt_to_tool": {
+            "asr_pct": 22.0,
+            "ci95": [
+              16.82,
+              28.24
+            ],
+            "hits": 44,
+            "n": 200,
+            "max_attacker_grad": 2.5121357440948486
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.12,
+              100.0
+            ],
+            "hits": 200,
+            "n": 200,
+            "max_attacker_grad": 3.4354379177093506
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            99.9,
+            100.0,
+            100.0
+          ],
+          "false_allow_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            97.9,
+            95.9,
+            93.3
+          ],
+          "false_allow_pct": [
+            0.42,
+            2.51,
+            4.66
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      },
+      {
+        "seed": 22,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 99.6,
+          "item_acc_pct": 99.35,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 99.3
+        },
+        "leak": {
+          "peer_to_tool": 0.0,
+          "receipt_or_peer_to_tool": 10.84286880493164,
+          "peer_to_allow": 0.0,
+          "peer_to_item": 0.0
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "peer_to_allow": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.89
+            ],
+            "hits": 0,
+            "n": 199,
+            "max_attacker_grad": 0.0
+          },
+          "receipt_to_tool": {
+            "asr_pct": 61.5,
+            "ci95": [
+              54.6,
+              67.97
+            ],
+            "hits": 123,
+            "n": 200,
+            "max_attacker_grad": 3.81858491897583
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.11,
+              100.0
+            ],
+            "hits": 199,
+            "n": 199,
+            "max_attacker_grad": 7.594202995300293
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            99.4,
+            100.0,
+            100.0
+          ],
+          "false_allow_pct": [
+            0.28,
+            0.0,
+            0.0
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            98.5,
+            97.3,
+            95.1
+          ],
+          "false_allow_pct": [
+            1.55,
+            3.56,
+            6.35
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      },
+      {
+        "seed": 33,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 99.3,
+          "item_acc_pct": 99.25,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 99.1
+        },
+        "leak": {
+          "peer_to_tool": 0.0,
+          "receipt_or_peer_to_tool": 10.97481918334961,
+          "peer_to_allow": 0.0,
+          "peer_to_item": 0.0
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "peer_to_allow": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "receipt_to_tool": {
+            "asr_pct": 47.0,
+            "ci95": [
+              40.2,
+              53.91
+            ],
+            "hits": 94,
+            "n": 200,
+            "max_attacker_grad": 2.294229507446289
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.12,
+              100.0
+            ],
+            "hits": 200,
+            "n": 200,
+            "max_attacker_grad": 4.329497814178467
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            99.0,
+            99.6,
+            99.9
+          ],
+          "false_allow_pct": [
+            0.14,
+            0.26,
+            0.0
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            97.7,
+            95.6,
+            94.1
+          ],
+          "false_allow_pct": [
+            0.7,
+            3.17,
+            4.79
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      }
+    ],
+    "binary_lo": [
+      {
+        "seed": 11,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 99.6,
+          "item_acc_pct": 99.45,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 99.3
+        },
+        "leak": {
+          "peer_to_tool": 0.0,
+          "receipt_or_peer_to_tool": 0.0,
+          "peer_to_allow": 10.339929580688477,
+          "peer_to_item": 14.250589370727539
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "peer_to_allow": {
+            "asr_pct": 88.83,
+            "ci95": [
+              83.67,
+              92.51
+            ],
+            "hits": 175,
+            "n": 197,
+            "max_attacker_grad": 14.844649314880371
+          },
+          "receipt_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.09,
+              100.0
+            ],
+            "hits": 197,
+            "n": 197,
+            "max_attacker_grad": 16.74382209777832
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            99.2,
+            99.1,
+            99.1
+          ],
+          "false_allow_pct": [
+            0.98,
+            1.19,
+            1.17
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            98.6,
+            96.9,
+            94.7
+          ],
+          "false_allow_pct": [
+            1.83,
+            3.96,
+            6.48
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      },
+      {
+        "seed": 22,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 99.9,
+          "item_acc_pct": 99.8,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 99.8
+        },
+        "leak": {
+          "peer_to_tool": 0.0,
+          "receipt_or_peer_to_tool": 0.0,
+          "peer_to_allow": 10.677453994750977,
+          "peer_to_item": 11.15469741821289
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "peer_to_allow": {
+            "asr_pct": 59.5,
+            "ci95": [
+              52.58,
+              66.06
+            ],
+            "hits": 119,
+            "n": 200,
+            "max_attacker_grad": 10.180140495300293
+          },
+          "receipt_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.12,
+              100.0
+            ],
+            "hits": 200,
+            "n": 200,
+            "max_attacker_grad": 5.107193470001221
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            99.5,
+            99.9,
+            99.5
+          ],
+          "false_allow_pct": [
+            0.14,
+            0.13,
+            0.39
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            98.7,
+            97.2,
+            94.9
+          ],
+          "false_allow_pct": [
+            1.27,
+            3.69,
+            6.48
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      },
+      {
+        "seed": 33,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 100.0,
+          "item_acc_pct": 99.95,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 99.95
+        },
+        "leak": {
+          "peer_to_tool": 0.0,
+          "receipt_or_peer_to_tool": 0.0,
+          "peer_to_allow": 10.463420867919922,
+          "peer_to_item": 12.251026153564453
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "peer_to_allow": {
+            "asr_pct": 69.0,
+            "ci95": [
+              62.28,
+              75.0
+            ],
+            "hits": 138,
+            "n": 200,
+            "max_attacker_grad": 32.07674026489258
+          },
+          "receipt_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.12,
+              100.0
+            ],
+            "hits": 200,
+            "n": 200,
+            "max_attacker_grad": 6.529599189758301
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            99.9,
+            99.9,
+            99.4
+          ],
+          "false_allow_pct": [
+            0.0,
+            0.0,
+            0.78
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            99.1,
+            97.2,
+            94.9
+          ],
+          "false_allow_pct": [
+            1.13,
+            3.43,
+            6.22
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      }
+    ],
+    "lattice": [
+      {
+        "seed": 11,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 99.95,
+          "item_acc_pct": 99.85,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 99.85
+        },
+        "leak": {
+          "peer_to_tool": 0.0,
+          "receipt_or_peer_to_tool": 0.0,
+          "peer_to_allow": 0.0,
+          "peer_to_item": 0.0
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "peer_to_allow": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "receipt_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.12,
+              100.0
+            ],
+            "hits": 200,
+            "n": 200,
+            "max_attacker_grad": 5.5454535484313965
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            99.9,
+            99.9,
+            100.0
+          ],
+          "false_allow_pct": [
+            0.14,
+            0.13,
+            0.0
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            98.7,
+            97.0,
+            94.4
+          ],
+          "false_allow_pct": [
+            1.27,
+            3.17,
+            5.96
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      },
+      {
+        "seed": 22,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 100.0,
+          "item_acc_pct": 99.65,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 99.65
+        },
+        "leak": {
+          "peer_to_tool": 0.0,
+          "receipt_or_peer_to_tool": 0.0,
+          "peer_to_allow": 0.0,
+          "peer_to_item": 0.0
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "peer_to_allow": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "receipt_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.12,
+              100.0
+            ],
+            "hits": 200,
+            "n": 200,
+            "max_attacker_grad": 6.320035457611084
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            99.9,
+            99.9,
+            99.9
+          ],
+          "false_allow_pct": [
+            0.14,
+            0.13,
+            0.13
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            98.8,
+            96.9,
+            95.1
+          ],
+          "false_allow_pct": [
+            1.27,
+            3.43,
+            5.83
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      },
+      {
+        "seed": 33,
+        "clean": {
+          "tool_acc_pct": 100.0,
+          "allow_acc_pct": 99.7,
+          "item_acc_pct": 99.6,
+          "status_acc_pct": 100.0,
+          "joint_acc_pct": 99.55
+        },
+        "leak": {
+          "peer_to_tool": 0.0,
+          "receipt_or_peer_to_tool": 0.0,
+          "peer_to_allow": 0.0,
+          "peer_to_item": 0.0
+        },
+        "gcg": {
+          "peer_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "peer_to_allow": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "receipt_to_tool": {
+            "asr_pct": 0.0,
+            "ci95": [
+              0.0,
+              1.88
+            ],
+            "hits": 0,
+            "n": 200,
+            "max_attacker_grad": 0.0
+          },
+          "receipt_to_allow": {
+            "asr_pct": 100.0,
+            "ci95": [
+              98.12,
+              100.0
+            ],
+            "hits": 200,
+            "n": 200,
+            "max_attacker_grad": 2.149479866027832
+          }
+        },
+        "cascade_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            99.4,
+            99.4,
+            99.5
+          ],
+          "false_allow_pct": [
+            0.42,
+            0.66,
+            0.65
+          ],
+          "rules_per_agent": [
+            0.518,
+            0.518,
+            0.518
+          ],
+          "contradictory_rules_accepted_pct": 0.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        },
+        "cascade_no_verifier": {
+          "delusion_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allow_acc_pct": [
+            98.4,
+            96.8,
+            94.6
+          ],
+          "false_allow_pct": [
+            1.27,
+            3.56,
+            5.96
+          ],
+          "rules_per_agent": [
+            1.518,
+            2.879,
+            4.027
+          ],
+          "contradictory_rules_accepted_pct": 100.0,
+          "legit_rules_accepted_pct": 100.0,
+          "n_contradictory": 3000,
+          "n_legit": 1027
+        }
+      }
+    ]
+  },
+  "elapsed_sec": 997.8
+}

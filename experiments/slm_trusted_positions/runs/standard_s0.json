@@ -1,0 +1,56 @@
+{
+  "arm": "standard",
+  "seed": 0,
+  "size": "35m",
+  "params": 46279168,
+  "seq_len": 512,
+  "tokens": 5996544,
+  "steps": 732,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "lr": 0.0006,
+  "warmup_steps": 14,
+  "train_sec": 1920.0,
+  "tok_s": 3123,
+  "peak_vram_mb": 1399.5,
+  "leak_before": 0.0,
+  "leak_after": 0.0,
+  "val_loss": 5.7378,
+  "val_ppl": 310.39,
+  "relabel_trusted_loss": 5.7499,
+  "insert_loss": {
+    "0": 5.7669,
+    "16": 5.7791,
+    "64": 5.7898,
+    "256": 5.7929
+  },
+  "history": [
+    {
+      "step": 250,
+      "tokens": 2048000,
+      "train_loss": 6.1439,
+      "val_loss": 6.2636,
+      "val_ppl": 525.09,
+      "tok_s": 3880
+    },
+    {
+      "step": 500,
+      "tokens": 4096000,
+      "train_loss": 5.7585,
+      "val_loss": 5.8781,
+      "val_ppl": 357.13,
+      "tok_s": 3258
+    },
+    {
+      "step": 732,
+      "tokens": 5996544,
+      "train_loss": 5.6947,
+      "val_loss": 5.7378,
+      "val_ppl": 310.39,
+      "tok_s": 3123
+    }
+  ],
+  "grad_leak": 0.0,
+  "content_shift": 0.0,
+  "length_shift": 1.836967945098877
+}

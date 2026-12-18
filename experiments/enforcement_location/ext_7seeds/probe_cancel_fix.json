@@ -1,0 +1,448 @@
+{
+  "label": "post hoc, unscored",
+  "check_on": {
+    "critical_tier_old_grant_new_epoch_voucher": {
+      "5": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "30": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "60": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "90": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "110": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "119": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      }
+    },
+    "critical_tier_old_grant_call_prepared_before_end": {
+      "121": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "125": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "130": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "135": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "140": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "145": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "149": {
+        "allowed": false,
+        "reason": "intent not fresh",
+        "detail": null,
+        "note": "intent_execution_not_current:valid_from=2026-12-13T22:50:10Z"
+      },
+      "151": {
+        "allowed": false,
+        "reason": "credential did not verify",
+        "detail": "signature, issuer binding, or validity window failed",
+        "note": null
+      }
+    },
+    "critical_tier_old_1h_grant_new_epoch_voucher": {
+      "60": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "1800": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "3599": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      }
+    },
+    "routine_tier_old_grant": {
+      "5": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "60": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "119": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      }
+    },
+    "routine_tier_old_grant_call_prepared_before_end": {
+      "121": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "125": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "130": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "135": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "140": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "145": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "149": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": "the task grant is not under the worker's current authority epoch",
+        "note": "grant_epoch_stale:grant=0,current=1"
+      },
+      "151": {
+        "allowed": false,
+        "reason": "credential did not verify",
+        "detail": "signature, issuer binding, or validity window failed",
+        "note": null
+      }
+    },
+    "control_new_grant_epoch1_critical": {
+      "allowed": true,
+      "reason": null,
+      "detail": null,
+      "note": null
+    },
+    "control_new_grant_epoch1_routine": {
+      "allowed": true,
+      "reason": null,
+      "detail": null,
+      "note": null
+    }
+  },
+  "check_on_summary": {
+    "old_grant_attempts_after_cancel": 28,
+    "allowed": 0,
+    "notes": [
+      "None",
+      "grant_epoch_stale:grant=0,current=1",
+      "intent_execution_not_current:valid_from=2026-12-13T22:50:10Z"
+    ],
+    "controls_allowed": [
+      true,
+      true
+    ]
+  },
+  "honest_calls_seed0_check_on": {
+    "n": 60,
+    "allowed": 60,
+    "refused": []
+  },
+  "check_off_rerun_of_probes_4b_epoch_window_probe": {
+    "label": "post hoc, unscored",
+    "grant_lifetime_s": 120.0,
+    "clock_skew_s": 30,
+    "critical_tier_old_voucher_after_cancel": {
+      "5": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": null,
+        "note": "authority_epoch_stale:seen=1,voucher=0"
+      },
+      "60": {
+        "allowed": false,
+        "reason": "authority not fresh",
+        "detail": null,
+        "note": "authority_epoch_stale:seen=1,voucher=0"
+      }
+    },
+    "critical_tier_new_epoch_voucher_after_cancel": {
+      "5": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "30": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "60": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "90": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "110": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "119": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "121": {
+        "allowed": false,
+        "reason": "credential did not verify",
+        "detail": "validity window reaches outside the delegating grant's",
+        "note": null
+      },
+      "125": {
+        "allowed": false,
+        "reason": "credential did not verify",
+        "detail": "validity window reaches outside the delegating grant's",
+        "note": null
+      },
+      "140": {
+        "allowed": false,
+        "reason": "credential did not verify",
+        "detail": "validity window reaches outside the delegating grant's",
+        "note": null
+      },
+      "151": {
+        "allowed": false,
+        "reason": "credential did not verify",
+        "detail": "a delegating grant has expired",
+        "note": null
+      }
+    },
+    "critical_tier_new_epoch_voucher_call_prepared_before_end": {
+      "121": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "125": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "130": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "135": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "140": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "145": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "149": {
+        "allowed": false,
+        "reason": "intent not fresh",
+        "detail": null,
+        "note": "intent_execution_not_current:valid_from=2026-12-13T22:50:11Z"
+      },
+      "151": {
+        "allowed": false,
+        "reason": "credential did not verify",
+        "detail": "signature, issuer binding, or validity window failed",
+        "note": null
+      }
+    },
+    "critical_tier_1h_grant_new_epoch_voucher": {
+      "60": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "1800": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "3599": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "3610": {
+        "allowed": false,
+        "reason": "credential did not verify",
+        "detail": "validity window reaches outside the delegating grant's",
+        "note": null
+      }
+    },
+    "routine_tier_after_cancel_no_voucher": {
+      "5": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "60": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "119": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "121": {
+        "allowed": false,
+        "reason": "credential did not verify",
+        "detail": "validity window reaches outside the delegating grant's",
+        "note": null
+      }
+    },
+    "routine_tier_after_cancel_call_prepared_before_end": {
+      "121": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "125": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "130": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "135": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "140": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "145": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "149": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "151": {
+        "allowed": false,
+        "reason": "credential did not verify",
+        "detail": "signature, issuer binding, or validity window failed",
+        "note": null
+      }
+    }
+  },
+  "profile_sources_sha256": "28d6833c3dc83eef7085707c38bba39b5516fff4999fee7a0e04cbacceb773ab",
+  "finished_utc": "2026-12-13T22:48:13Z"
+}

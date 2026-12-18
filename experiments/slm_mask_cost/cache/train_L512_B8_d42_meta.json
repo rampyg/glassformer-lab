@@ -1,0 +1,10 @@
+{
+  "steps": 6000,
+  "batch": 8,
+  "seq_len": 512,
+  "data_seed": 42,
+  "tokens": 24576000,
+  "docs_consumed": 42108,
+  "batches_with_untrusted_span": 1458,
+  "source": "pretrain_stream.stream_train_batches(skip_docs=200)"
+}

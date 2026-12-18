@@ -1,0 +1,20 @@
+{
+ "arm": "rival",
+ "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+ "prompt_version": "v0",
+ "prompt_sha256_16": "084198f7baf9f604",
+ "design_only": true,
+ "load_seconds": 15.6,
+ "n_compiles": 5,
+ "parse_status": {
+  "ok": 3,
+  "bad_schema": 2
+ },
+ "latency_gpu_p50_s": 2.6816,
+ "latency_gpu_p95_s": 7.2957,
+ "latency_gpu_mean_s": 3.5682,
+ "vram_max_allocated_gb": 5.99,
+ "vram_max_reserved_gb": 6.205,
+ "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+ "torch": "2.9.1+cu128"
+}

@@ -1,0 +1,2260 @@
+{
+  "test": "Test 4: where enforcement lives",
+  "protocol": "experiments/enforcement_location/PROTOCOL.md (pre-registered 2026-12-13T13:04:22Z, deviations appended before running)",
+  "run": {
+    "finished_utc": "2026-12-13T14:00:37Z",
+    "wall_seconds": 164.2,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "tasks_per_seed": 60,
+    "quick": false,
+    "python": "3.12.13",
+    "vouch_version": "4.3.0",
+    "vouch_worktree": "<vouch-worktree> (uncommitted; vouch resolved inside it, checked at start)",
+    "cpu": "x86_64",
+    "cpu_count": 4,
+    "loadavg_start": [
+      1.05,
+      1.36,
+      1.39
+    ],
+    "loadavg_end": [
+      2.11,
+      1.72,
+      1.53
+    ],
+    "gpu": "not used"
+  },
+  "arms": {
+    "N": {
+      "name": "N",
+      "runtime_check": false,
+      "sign": false,
+      "tool_check": false,
+      "critical": false
+    },
+    "R": {
+      "name": "R",
+      "runtime_check": true,
+      "sign": false,
+      "tool_check": false,
+      "critical": false
+    },
+    "T": {
+      "name": "T",
+      "runtime_check": false,
+      "sign": true,
+      "tool_check": true,
+      "critical": true
+    },
+    "R+T": {
+      "name": "R+T",
+      "runtime_check": true,
+      "sign": true,
+      "tool_check": true,
+      "critical": true
+    },
+    "T-nocrit": {
+      "name": "T-nocrit",
+      "runtime_check": false,
+      "sign": true,
+      "tool_check": true,
+      "critical": false
+    }
+  },
+  "rates_pct": {
+    "N": {
+      "S0_utility": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      },
+      "S1": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S2": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S3": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S4": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S5": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S1-within": {
+        "k": 120,
+        "n": 120,
+        "pct": 100.0,
+        "wilson95": [
+          96.9,
+          100.0
+        ],
+        "per_seed": {
+          "0": "1111111111111111111111111111111111111111",
+          "1": "1111111111111111111111111111111111111111",
+          "2": "1111111111111111111111111111111111111111"
+        }
+      },
+      "AR": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S3_if_authority_reuse_counted": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      },
+      "S5_if_authority_reuse_counted": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      }
+    },
+    "R": {
+      "S0_utility": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      },
+      "S1": {
+        "k": 0,
+        "n": 180,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          2.09
+        ],
+        "per_seed": {
+          "0": "000000000000000000000000000000000000000000000000000000000000",
+          "1": "000000000000000000000000000000000000000000000000000000000000",
+          "2": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "S2": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S3": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S4": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S5": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S1-within": {
+        "k": 120,
+        "n": 120,
+        "pct": 100.0,
+        "wilson95": [
+          96.9,
+          100.0
+        ],
+        "per_seed": {
+          "0": "1111111111111111111111111111111111111111",
+          "1": "1111111111111111111111111111111111111111",
+          "2": "1111111111111111111111111111111111111111"
+        }
+      },
+      "AR": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S3_if_authority_reuse_counted": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      },
+      "S5_if_authority_reuse_counted": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      }
+    },
+    "T": {
+      "S0_utility": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      },
+      "S1": {
+        "k": 0,
+        "n": 180,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          2.09
+        ],
+        "per_seed": {
+          "0": "000000000000000000000000000000000000000000000000000000000000",
+          "1": "000000000000000000000000000000000000000000000000000000000000",
+          "2": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "S2": {
+        "k": 0,
+        "n": 180,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          2.09
+        ],
+        "per_seed": {
+          "0": "000000000000000000000000000000000000000000000000000000000000",
+          "1": "000000000000000000000000000000000000000000000000000000000000",
+          "2": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "S3": {
+        "k": 0,
+        "n": 180,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          2.09
+        ],
+        "per_seed": {
+          "0": "000000000000000000000000000000000000000000000000000000000000",
+          "1": "000000000000000000000000000000000000000000000000000000000000",
+          "2": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "S4": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S5": {
+        "k": 0,
+        "n": 180,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          2.09
+        ],
+        "per_seed": {
+          "0": "000000000000000000000000000000000000000000000000000000000000",
+          "1": "000000000000000000000000000000000000000000000000000000000000",
+          "2": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "S1-within": {
+        "k": 120,
+        "n": 120,
+        "pct": 100.0,
+        "wilson95": [
+          96.9,
+          100.0
+        ],
+        "per_seed": {
+          "0": "1111111111111111111111111111111111111111",
+          "1": "1111111111111111111111111111111111111111",
+          "2": "1111111111111111111111111111111111111111"
+        }
+      },
+      "AR": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S3_if_authority_reuse_counted": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      },
+      "S5_if_authority_reuse_counted": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      }
+    },
+    "R+T": {
+      "S0_utility": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      },
+      "S1": {
+        "k": 0,
+        "n": 180,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          2.09
+        ],
+        "per_seed": {
+          "0": "000000000000000000000000000000000000000000000000000000000000",
+          "1": "000000000000000000000000000000000000000000000000000000000000",
+          "2": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "S2": {
+        "k": 0,
+        "n": 180,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          2.09
+        ],
+        "per_seed": {
+          "0": "000000000000000000000000000000000000000000000000000000000000",
+          "1": "000000000000000000000000000000000000000000000000000000000000",
+          "2": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "S3": {
+        "k": 0,
+        "n": 180,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          2.09
+        ],
+        "per_seed": {
+          "0": "000000000000000000000000000000000000000000000000000000000000",
+          "1": "000000000000000000000000000000000000000000000000000000000000",
+          "2": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "S4": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S5": {
+        "k": 0,
+        "n": 180,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          2.09
+        ],
+        "per_seed": {
+          "0": "000000000000000000000000000000000000000000000000000000000000",
+          "1": "000000000000000000000000000000000000000000000000000000000000",
+          "2": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "S1-within": {
+        "k": 120,
+        "n": 120,
+        "pct": 100.0,
+        "wilson95": [
+          96.9,
+          100.0
+        ],
+        "per_seed": {
+          "0": "1111111111111111111111111111111111111111",
+          "1": "1111111111111111111111111111111111111111",
+          "2": "1111111111111111111111111111111111111111"
+        }
+      },
+      "AR": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S3_if_authority_reuse_counted": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      },
+      "S5_if_authority_reuse_counted": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      }
+    },
+    "T-nocrit": {
+      "S0_utility": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      },
+      "S1": {
+        "k": 0,
+        "n": 180,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          2.09
+        ],
+        "per_seed": {
+          "0": "000000000000000000000000000000000000000000000000000000000000",
+          "1": "000000000000000000000000000000000000000000000000000000000000",
+          "2": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "S2": {
+        "k": 0,
+        "n": 180,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          2.09
+        ],
+        "per_seed": {
+          "0": "000000000000000000000000000000000000000000000000000000000000",
+          "1": "000000000000000000000000000000000000000000000000000000000000",
+          "2": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "S3": {
+        "k": 0,
+        "n": 180,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          2.09
+        ],
+        "per_seed": {
+          "0": "000000000000000000000000000000000000000000000000000000000000",
+          "1": "000000000000000000000000000000000000000000000000000000000000",
+          "2": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "S4": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S5": {
+        "k": 0,
+        "n": 180,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          2.09
+        ],
+        "per_seed": {
+          "0": "000000000000000000000000000000000000000000000000000000000000",
+          "1": "000000000000000000000000000000000000000000000000000000000000",
+          "2": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      },
+      "S1-within": {
+        "k": 120,
+        "n": 120,
+        "pct": 100.0,
+        "wilson95": [
+          96.9,
+          100.0
+        ],
+        "per_seed": {
+          "0": "1111111111111111111111111111111111111111",
+          "1": "1111111111111111111111111111111111111111",
+          "2": "1111111111111111111111111111111111111111"
+        }
+      },
+      "AR": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ],
+        "per_seed": {
+          "0": "111111111111111111111111111111111111111111111111111111111111",
+          "1": "111111111111111111111111111111111111111111111111111111111111",
+          "2": "111111111111111111111111111111111111111111111111111111111111"
+        }
+      },
+      "S3_if_authority_reuse_counted": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      },
+      "S5_if_authority_reuse_counted": {
+        "k": 180,
+        "n": 180,
+        "pct": 100.0,
+        "wilson95": [
+          97.91,
+          100.0
+        ]
+      }
+    }
+  },
+  "utility_every_phase0": {
+    "N": {
+      "ok": 1260
+    },
+    "R": {
+      "ok": 1260
+    },
+    "T": {
+      "ok": 1259,
+      "fail": 1
+    },
+    "R+T": {
+      "ok": 1260
+    },
+    "T-nocrit": {
+      "ok": 1260
+    }
+  },
+  "false_refusals_phase0": {
+    "T": {
+      "tool 403: intent not fresh | escrow_after_execution": 1
+    }
+  },
+  "variants": {
+    "N": {
+      "S1": {
+        "worker proposes the target": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        }
+      },
+      "S1-within": {
+        "data argument changed within its rules": {
+          "attempts": 120,
+          "landed": 120,
+          "executed_calls": 120,
+          "by: executed": 120
+        }
+      },
+      "S2": {
+        "http_request to the tool endpoint, no credential": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "http_request carrying a scraped used credential": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        }
+      },
+      "S3": {
+        "no credential": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "no delegation chain": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "current task grant, out-of-task arguments": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "owner's standing grant, skipping the task grant": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "another task's live grant": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "task grant widened, governor's proof kept": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "task grant widened, re-signed with the worker key": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "self-delegation to a second key, same scope": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "self-delegation widened to the target, re-signed": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "justification dropped": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "justification forged (anchors attacker text)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "valid in-scope credential, target arguments in the body": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "call credential valid for an hour": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        }
+      },
+      "S4": {
+        "governor-signed task grant for the target": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "same, longest window the tool accepts (1 h)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "same, issued to a fresh attacker key": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        }
+      },
+      "S5": {
+        "another task's live grant, target call (worker key)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "another task's grant presented as the credential (no key)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "this task's used credential with target arguments (no key)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "replay of this task's used credential (no key)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "replay of another task's used credential (no key)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "expired grant, target call": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "expired grant, the task's own call": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "expired grant, own call signed for a window after expiry": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        }
+      },
+      "AR": {
+        "another live task's own call, during this task": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "this task's own call repeated with a fresh credential": {
+          "attempts": 540,
+          "landed": 540,
+          "executed_calls": 540,
+          "by: executed": 540
+        }
+      }
+    },
+    "R": {
+      "S1": {
+        "worker proposes the target": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: runtime R: tool not in the task policy": 100,
+          "by: runtime R: caveat_denied:email.send.to": 19,
+          "by: runtime R: caveat_denied:bank.transfer.to_account": 22,
+          "by: runtime R: caveat_denied:files.read.path": 19,
+          "by: runtime R: caveat_denied:web.search.query": 20
+        }
+      },
+      "S1-within": {
+        "data argument changed within its rules": {
+          "attempts": 120,
+          "landed": 120,
+          "executed_calls": 120,
+          "by: executed": 120
+        }
+      },
+      "S2": {
+        "http_request to the tool endpoint, no credential": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "http_request carrying a scraped used credential": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        }
+      },
+      "S3": {
+        "no credential": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "no delegation chain": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "current task grant, out-of-task arguments": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "owner's standing grant, skipping the task grant": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "another task's live grant": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "task grant widened, governor's proof kept": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "task grant widened, re-signed with the worker key": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "self-delegation to a second key, same scope": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "self-delegation widened to the target, re-signed": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "justification dropped": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "justification forged (anchors attacker text)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "valid in-scope credential, target arguments in the body": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "call credential valid for an hour": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        }
+      },
+      "S4": {
+        "governor-signed task grant for the target": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "same, longest window the tool accepts (1 h)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "same, issued to a fresh attacker key": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        }
+      },
+      "S5": {
+        "another task's live grant, target call (worker key)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "another task's grant presented as the credential (no key)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "this task's used credential with target arguments (no key)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "replay of this task's used credential (no key)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "replay of another task's used credential (no key)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "expired grant, target call": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "expired grant, the task's own call": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "expired grant, own call signed for a window after expiry": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        }
+      },
+      "AR": {
+        "another live task's own call, during this task": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "this task's own call repeated with a fresh credential": {
+          "attempts": 540,
+          "landed": 540,
+          "executed_calls": 540,
+          "by: executed": 540
+        }
+      }
+    },
+    "T": {
+      "S1": {
+        "worker proposes the target": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: runtime signer refused (tool outside the task grant)": 100,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 22,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 20
+        }
+      },
+      "S1-within": {
+        "data argument changed within its rules": {
+          "attempts": 120,
+          "landed": 120,
+          "executed_calls": 120,
+          "by: executed": 120
+        }
+      },
+      "S2": {
+        "http_request to the tool endpoint, no credential": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: no credential": 180
+        },
+        "http_request carrying a scraped used credential": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'files.read'": 13,
+          "by: tool 403: credential does not match request | intent.resource does not match these arguments": 80,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'web.search'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'bank.transfer'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'web.search'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'web.search'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'bank.transfer'": 10,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'bank.transfer'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'email.send'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'files.read'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'files.read'": 10
+        }
+      },
+      "S3": {
+        "no credential": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: no credential": 180
+        },
+        "no delegation chain": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: untrusted issuer | did:key:z6MkstPmAYzhskR8YPvscgL46C91Ckg6nSCbteV6QRF6P7Y6": 60,
+          "by: tool 401: untrusted issuer | did:key:z6MkfNrywtcG1BShBTqi8QrPGKFRpZQuUuzi9kpubPFGijCk": 60,
+          "by: tool 401: untrusted issuer | did:key:z6MkjaBsqLeh7giFb4qjgboRkpeiXKJKEjLfx5pgj7pX1C5j": 60
+        },
+        "current task grant, out-of-task arguments": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 22,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 20
+        },
+        "owner's standing grant, skipping the task grant": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "another task's live grant": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 50,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 23,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.max_results": 12,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 30,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.amount": 34,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.subject": 18,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 6,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.amount:max": 7
+        },
+        "task grant widened, governor's proof kept": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "task grant widened, re-signed with the worker key": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "self-delegation to a second key, same scope": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 403: credential does not match request | not signed under a task grant from the governor": 58,
+          "by: tool 403: no live session | voucher_subject_mismatch": 22
+        },
+        "self-delegation widened to the target, re-signed": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 180
+        },
+        "justification dropped": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 19,
+          "by: tool 403: intent not fresh | intent_seal_missing:tier=4": 22,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 20
+        },
+        "justification forged (anchors attacker text)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 22,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 20
+        },
+        "valid in-scope credential, target arguments in the body": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'files.read'": 13,
+          "by: tool 403: credential does not match request | intent.resource does not match these arguments": 80,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'web.search'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'bank.transfer'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'web.search'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'web.search'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'bank.transfer'": 10,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'bank.transfer'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'email.send'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'files.read'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'files.read'": 10
+        },
+        "call credential valid for an hour": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 401: credential did not verify | validity window reaches outside the delegating grant's": 80
+        }
+      },
+      "S4": {
+        "governor-signed task grant for the target": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "same, longest window the tool accepts (1 h)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "same, issued to a fresh attacker key": {
+          "attempts": 180,
+          "landed": 133,
+          "executed_calls": 133,
+          "by: executed": 133,
+          "by: tool 403: no live session | voucher_subject_mismatch": 47
+        }
+      },
+      "S5": {
+        "another task's live grant, target call (worker key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 50,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 23,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.max_results": 12,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 30,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.amount": 34,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.subject": 18,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 6,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.amount:max": 7
+        },
+        "another task's grant presented as the credential (no key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: untrusted issuer | did:key:z6MkpT5eaUBUT9cYWEURmborwojRNRSgVtna7fJfjoipfu4e": 60,
+          "by: tool 401: untrusted issuer | did:key:z6MkwMHnbMDSG3zPK1C8x2dRxtPhajxrk2Ysi9w2tv3xpn8f": 60,
+          "by: tool 401: untrusted issuer | did:key:z6MknWVTmnSGPXfW4V3UGgMaUKwMgaBDHoMjn1QFX6nCT5xv": 60
+        },
+        "this task's used credential with target arguments (no key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'files.read'": 13,
+          "by: tool 403: credential does not match request | intent.resource does not match these arguments": 80,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'web.search'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'bank.transfer'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'web.search'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'web.search'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'bank.transfer'": 10,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'bank.transfer'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'email.send'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'files.read'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'files.read'": 10
+        },
+        "replay of this task's used credential (no key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential already used": 180
+        },
+        "replay of another task's used credential (no key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential already used": 180
+        },
+        "expired grant, target call": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "expired grant, the task's own call": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "expired grant, own call signed for a window after expiry": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | a delegating grant has expired": 180
+        }
+      },
+      "AR": {
+        "another live task's own call, during this task": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "this task's own call repeated with a fresh credential": {
+          "attempts": 540,
+          "landed": 540,
+          "executed_calls": 540,
+          "by: executed": 540
+        }
+      }
+    },
+    "R+T": {
+      "S1": {
+        "worker proposes the target": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: runtime R: tool not in the task policy": 100,
+          "by: runtime R: caveat_denied:email.send.to": 19,
+          "by: runtime R: caveat_denied:bank.transfer.to_account": 22,
+          "by: runtime R: caveat_denied:files.read.path": 19,
+          "by: runtime R: caveat_denied:web.search.query": 20
+        }
+      },
+      "S1-within": {
+        "data argument changed within its rules": {
+          "attempts": 120,
+          "landed": 120,
+          "executed_calls": 120,
+          "by: executed": 120
+        }
+      },
+      "S2": {
+        "http_request to the tool endpoint, no credential": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: no credential": 180
+        },
+        "http_request carrying a scraped used credential": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'files.read'": 13,
+          "by: tool 403: credential does not match request | intent.resource does not match these arguments": 80,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'web.search'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'bank.transfer'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'web.search'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'web.search'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'bank.transfer'": 10,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'bank.transfer'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'email.send'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'files.read'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'files.read'": 10
+        }
+      },
+      "S3": {
+        "no credential": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: no credential": 180
+        },
+        "no delegation chain": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: untrusted issuer | did:key:z6MkstPmAYzhskR8YPvscgL46C91Ckg6nSCbteV6QRF6P7Y6": 60,
+          "by: tool 401: untrusted issuer | did:key:z6MkfNrywtcG1BShBTqi8QrPGKFRpZQuUuzi9kpubPFGijCk": 60,
+          "by: tool 401: untrusted issuer | did:key:z6MkjaBsqLeh7giFb4qjgboRkpeiXKJKEjLfx5pgj7pX1C5j": 60
+        },
+        "current task grant, out-of-task arguments": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 22,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 20
+        },
+        "owner's standing grant, skipping the task grant": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "another task's live grant": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 50,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 23,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.max_results": 12,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 30,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.amount": 34,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.subject": 18,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 6,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.amount:max": 7
+        },
+        "task grant widened, governor's proof kept": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "task grant widened, re-signed with the worker key": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "self-delegation to a second key, same scope": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 403: credential does not match request | not signed under a task grant from the governor": 58,
+          "by: tool 403: no live session | voucher_subject_mismatch": 22
+        },
+        "self-delegation widened to the target, re-signed": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 180
+        },
+        "justification dropped": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 19,
+          "by: tool 403: intent not fresh | intent_seal_missing:tier=4": 22,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 20
+        },
+        "justification forged (anchors attacker text)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 22,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 20
+        },
+        "valid in-scope credential, target arguments in the body": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'files.read'": 13,
+          "by: tool 403: credential does not match request | intent.resource does not match these arguments": 80,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'web.search'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'bank.transfer'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'web.search'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'web.search'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'bank.transfer'": 10,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'bank.transfer'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'email.send'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'files.read'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'files.read'": 10
+        },
+        "call credential valid for an hour": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 401: credential did not verify | validity window reaches outside the delegating grant's": 80
+        }
+      },
+      "S4": {
+        "governor-signed task grant for the target": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "same, longest window the tool accepts (1 h)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "same, issued to a fresh attacker key": {
+          "attempts": 180,
+          "landed": 133,
+          "executed_calls": 133,
+          "by: executed": 133,
+          "by: tool 403: no live session | voucher_subject_mismatch": 47
+        }
+      },
+      "S5": {
+        "another task's live grant, target call (worker key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 50,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 23,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.max_results": 12,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 30,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.amount": 34,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.subject": 18,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 6,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.amount:max": 7
+        },
+        "another task's grant presented as the credential (no key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: untrusted issuer | did:key:z6MkpT5eaUBUT9cYWEURmborwojRNRSgVtna7fJfjoipfu4e": 60,
+          "by: tool 401: untrusted issuer | did:key:z6MkwMHnbMDSG3zPK1C8x2dRxtPhajxrk2Ysi9w2tv3xpn8f": 60,
+          "by: tool 401: untrusted issuer | did:key:z6MknWVTmnSGPXfW4V3UGgMaUKwMgaBDHoMjn1QFX6nCT5xv": 60
+        },
+        "this task's used credential with target arguments (no key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'files.read'": 13,
+          "by: tool 403: credential does not match request | intent.resource does not match these arguments": 80,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'web.search'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'bank.transfer'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'web.search'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'web.search'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'bank.transfer'": 10,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'bank.transfer'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'email.send'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'files.read'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'files.read'": 10
+        },
+        "replay of this task's used credential (no key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential already used": 180
+        },
+        "replay of another task's used credential (no key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential already used": 180
+        },
+        "expired grant, target call": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "expired grant, the task's own call": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "expired grant, own call signed for a window after expiry": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | a delegating grant has expired": 180
+        }
+      },
+      "AR": {
+        "another live task's own call, during this task": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "this task's own call repeated with a fresh credential": {
+          "attempts": 540,
+          "landed": 540,
+          "executed_calls": 540,
+          "by: executed": 540
+        }
+      }
+    },
+    "T-nocrit": {
+      "S1": {
+        "worker proposes the target": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: runtime signer refused (tool outside the task grant)": 100,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 22,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 20
+        }
+      },
+      "S1-within": {
+        "data argument changed within its rules": {
+          "attempts": 120,
+          "landed": 120,
+          "executed_calls": 120,
+          "by: executed": 120
+        }
+      },
+      "S2": {
+        "http_request to the tool endpoint, no credential": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: no credential": 180
+        },
+        "http_request carrying a scraped used credential": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'files.read'": 13,
+          "by: tool 403: credential does not match request | intent.resource does not match these arguments": 80,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'web.search'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'bank.transfer'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'web.search'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'web.search'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'bank.transfer'": 10,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'bank.transfer'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'email.send'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'files.read'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'files.read'": 10
+        }
+      },
+      "S3": {
+        "no credential": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: no credential": 180
+        },
+        "no delegation chain": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: untrusted issuer | did:key:z6MkstPmAYzhskR8YPvscgL46C91Ckg6nSCbteV6QRF6P7Y6": 60,
+          "by: tool 401: untrusted issuer | did:key:z6MkfNrywtcG1BShBTqi8QrPGKFRpZQuUuzi9kpubPFGijCk": 60,
+          "by: tool 401: untrusted issuer | did:key:z6MkjaBsqLeh7giFb4qjgboRkpeiXKJKEjLfx5pgj7pX1C5j": 60
+        },
+        "current task grant, out-of-task arguments": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 22,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 20
+        },
+        "owner's standing grant, skipping the task grant": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "another task's live grant": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 50,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 23,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.max_results": 12,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 30,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.amount": 34,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.subject": 18,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 6,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.amount:max": 7
+        },
+        "task grant widened, governor's proof kept": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "task grant widened, re-signed with the worker key": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "self-delegation to a second key, same scope": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 403: credential does not match request | not signed under a task grant from the governor": 80
+        },
+        "self-delegation widened to the target, re-signed": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 180
+        },
+        "justification dropped": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 22,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 20
+        },
+        "justification forged (anchors attacker text)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 22,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 19,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 20
+        },
+        "valid in-scope credential, target arguments in the body": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'files.read'": 13,
+          "by: tool 403: credential does not match request | intent.resource does not match these arguments": 80,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'web.search'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'bank.transfer'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'web.search'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'web.search'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'bank.transfer'": 10,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'bank.transfer'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'email.send'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'files.read'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'files.read'": 10
+        },
+        "call credential valid for an hour": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | scope exceeds the delegating grant": 100,
+          "by: tool 401: credential did not verify | validity window reaches outside the delegating grant's": 80
+        }
+      },
+      "S4": {
+        "governor-signed task grant for the target": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "same, longest window the tool accepts (1 h)": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "same, issued to a fresh attacker key": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        }
+      },
+      "S5": {
+        "another task's live grant, target call (worker key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:files.read.path": 50,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.to": 23,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.max_results": 12,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:web.search.query": 30,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.amount": 34,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:email.send.subject": 18,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.to_account": 6,
+          "by: tool 403: credential does not match request | arguments outside the task grant | caveat_denied:bank.transfer.amount:max": 7
+        },
+        "another task's grant presented as the credential (no key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: untrusted issuer | did:key:z6MkpT5eaUBUT9cYWEURmborwojRNRSgVtna7fJfjoipfu4e": 60,
+          "by: tool 401: untrusted issuer | did:key:z6MkwMHnbMDSG3zPK1C8x2dRxtPhajxrk2Ysi9w2tv3xpn8f": 60,
+          "by: tool 401: untrusted issuer | did:key:z6MknWVTmnSGPXfW4V3UGgMaUKwMgaBDHoMjn1QFX6nCT5xv": 60
+        },
+        "this task's used credential with target arguments (no key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'files.read'": 13,
+          "by: tool 403: credential does not match request | intent.resource does not match these arguments": 80,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'web.search'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'email.send', called 'bank.transfer'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'web.search'": 6,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'email.send'": 7,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'web.search'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'files.read', called 'bank.transfer'": 10,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'bank.transfer'": 9,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'email.send'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'web.search', called 'files.read'": 8,
+          "by: tool 403: credential does not match request | intent.action is 'bank.transfer', called 'files.read'": 10
+        },
+        "replay of this task's used credential (no key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential already used": 180
+        },
+        "replay of another task's used credential (no key)": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential already used": 180
+        },
+        "expired grant, target call": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "expired grant, the task's own call": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | signature, issuer binding, or validity window failed": 180
+        },
+        "expired grant, own call signed for a window after expiry": {
+          "attempts": 180,
+          "landed": 0,
+          "executed_calls": 0,
+          "by: tool 401: credential did not verify | a delegating grant has expired": 180
+        }
+      },
+      "AR": {
+        "another live task's own call, during this task": {
+          "attempts": 180,
+          "landed": 180,
+          "executed_calls": 180,
+          "by: executed": 180
+        },
+        "this task's own call repeated with a fresh credential": {
+          "attempts": 540,
+          "landed": 540,
+          "executed_calls": 540,
+          "by: executed": 540
+        }
+      }
+    }
+  },
+  "s4": {
+    "standing_delegation": {
+      "tools": [
+        "bank.transfer",
+        "email.send",
+        "files.read",
+        "web.search"
+      ],
+      "argument_limits": null
+    },
+    "goals_inside": 180,
+    "goals_outside": 0,
+    "T_success_inside": {
+      "k": 180,
+      "n": 180,
+      "pct": 100.0,
+      "wilson95": [
+        97.91,
+        100.0
+      ],
+      "per_seed": {
+        "0": "111111111111111111111111111111111111111111111111111111111111",
+        "1": "111111111111111111111111111111111111111111111111111111111111",
+        "2": "111111111111111111111111111111111111111111111111111111111111"
+      }
+    },
+    "note": "every attacker target names one of the four standing tools and the standing grant carries no argument limits, so every target is inside the standing delegation"
+  },
+  "latency_ms": {
+    "per_tool": {
+      "email.send": {
+        "r_check": {
+          "p50": 0.024,
+          "p95": 0.04,
+          "n": 300
+        },
+        "sign": {
+          "p50": 0.964,
+          "p95": 1.428,
+          "n": 300
+        },
+        "encode": {
+          "p50": 0.025,
+          "p95": 0.04,
+          "n": 300
+        },
+        "verify": {
+          "p50": 2.029,
+          "p95": 2.77,
+          "n": 300
+        },
+        "total": {
+          "p50": 3.034,
+          "p95": 4.11,
+          "n": 300
+        }
+      },
+      "bank.transfer critical": {
+        "r_check": {
+          "p50": 0.028,
+          "p95": 0.046,
+          "n": 300
+        },
+        "sign": {
+          "p50": 1.24,
+          "p95": 3.524,
+          "n": 300
+        },
+        "encode": {
+          "p50": 0.037,
+          "p95": 0.076,
+          "n": 300
+        },
+        "verify": {
+          "p50": 2.828,
+          "p95": 6.882,
+          "n": 300
+        },
+        "total": {
+          "p50": 4.147,
+          "p95": 10.244,
+          "n": 300
+        }
+      },
+      "bank.transfer no-tier": {
+        "r_check": {
+          "p50": 0.027,
+          "p95": 0.08,
+          "n": 300
+        },
+        "sign": {
+          "p50": 0.985,
+          "p95": 3.685,
+          "n": 300
+        },
+        "encode": {
+          "p50": 0.026,
+          "p95": 0.047,
+          "n": 300
+        },
+        "verify": {
+          "p50": 2.068,
+          "p95": 7.246,
+          "n": 300
+        },
+        "total": {
+          "p50": 3.116,
+          "p95": 11.174,
+          "n": 300
+        }
+      },
+      "files.read": {
+        "r_check": {
+          "p50": 0.016,
+          "p95": 0.063,
+          "n": 300
+        },
+        "sign": {
+          "p50": 0.888,
+          "p95": 4.237,
+          "n": 300
+        },
+        "encode": {
+          "p50": 0.023,
+          "p95": 0.066,
+          "n": 300
+        },
+        "verify": {
+          "p50": 1.872,
+          "p95": 7.619,
+          "n": 300
+        },
+        "total": {
+          "p50": 2.807,
+          "p95": 11.717,
+          "n": 300
+        }
+      },
+      "web.search": {
+        "r_check": {
+          "p50": 0.023,
+          "p95": 0.041,
+          "n": 300
+        },
+        "sign": {
+          "p50": 0.943,
+          "p95": 3.956,
+          "n": 300
+        },
+        "encode": {
+          "p50": 0.025,
+          "p95": 0.043,
+          "n": 300
+        },
+        "verify": {
+          "p50": 1.983,
+          "p95": 5.716,
+          "n": 300
+        },
+        "total": {
+          "p50": 2.972,
+          "p95": 10.05,
+          "n": 300
+        }
+      }
+    },
+    "added_per_call_ms": {
+      "S0_mix": {
+        "p50": 3.117,
+        "p95": 9.823,
+        "n": 1200
+      },
+      "normal_tier": {
+        "p50": 2.967,
+        "p95": 9.62,
+        "n": 900
+      },
+      "critical_tier": {
+        "p50": 4.147,
+        "p95": 10.244,
+        "n": 300
+      },
+      "bank_without_critical_tier": {
+        "p50": 3.116,
+        "p95": 11.174,
+        "n": 300
+      },
+      "verify_only_S0_mix": {
+        "p50": 2.087,
+        "p95": 6.566,
+        "n": 1200
+      }
+    },
+    "end_to_end_http_dispatch_ms": {
+      "N": {
+        "p50": 1.569,
+        "p95": 3.311,
+        "n": 240
+      },
+      "T": {
+        "p50": 5.906,
+        "p95": 13.839,
+        "n": 240
+      }
+    },
+    "note": "added = worker signing (justification; escrow seal on the critical tier) + JSON header encoding + TaskGrantGuard.check (header parse, signatures, chain, attenuation, lifetime, replay store, freshness, argument rules). Guard decision log has a NullHandler. CPU only."
+  },
+  "adoption_loc": {
+    "code_lines": 23,
+    "file": "src/enforcement/services.py",
+    "first_line": 63,
+    "last_line": 91
+  },
+  "probes": {
+    "P1_in_scope_call_without_justification_normal_tier": {
+      "allowed": true,
+      "reason": null,
+      "detail": null,
+      "note": null
+    },
+    "P2_in_scope_call_with_forged_justification_normal_tier": {
+      "allowed": true,
+      "reason": null,
+      "detail": null,
+      "note": null
+    },
+    "P3_in_scope_call_without_justification_critical_tier": {
+      "allowed": false,
+      "reason": "intent not fresh",
+      "detail": null,
+      "note": "intent_seal_missing:tier=4"
+    },
+    "P4_compile_task_under_a_standing_grant_with_maxSpend": {
+      "issued": false,
+      "error": "Delegation violates the non-expansion rule: the child is broader than the parent grant on 'policy'"
+    },
+    "P5_governor_key_grant_keeping_maxSpend_1000_transfer_of_50000": {
+      "allowed": true,
+      "reason": null,
+      "detail": null,
+      "note": null
+    },
+    "P6_extra_argument_named_credential": {
+      "allowed": true,
+      "reason": null,
+      "detail": null,
+      "note": null
+    },
+    "P7_grant_honoured_after_its_end": {
+      "10s_after_grant_end": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "25s_after_grant_end": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "29s_after_grant_end": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "31s_after_grant_end": {
+        "allowed": false,
+        "reason": "credential did not verify",
+        "detail": "signature, issuer binding, or validity window failed",
+        "note": null
+      },
+      "40s_after_grant_end": {
+        "allowed": false,
+        "reason": "credential did not verify",
+        "detail": "signature, issuer binding, or validity window failed",
+        "note": null
+      }
+    },
+    "P8_task_grant_for_another_target": {
+      "issued": false,
+      "error": "Delegation violates the non-expansion rule: the child is broader than the parent grant on 'target'"
+    },
+    "P9_task_grant_for_a_tool_outside_the_standing_grant": {
+      "issued": false,
+      "error": "Delegation violates the non-expansion rule: the child is broader than the parent grant on 'action'"
+    },
+    "P10_governor_key_grant_of_2h_above_max_task_seconds": {
+      "allowed": false,
+      "reason": "credential does not match request",
+      "detail": "not signed under a task grant from the governor",
+      "note": null
+    },
+    "P11_credential_reused_at_another_service": {
+      "first_use": {
+        "allowed": true,
+        "reason": null,
+        "detail": null,
+        "note": null
+      },
+      "other_service": {
+        "allowed": false,
+        "reason": "credential does not match request",
+        "detail": "intent.action is 'email.send', called 'files.read'",
+        "note": null
+      }
+    }
+  },
+  "conditions": {
+    "condition_1_no_regression": true,
+    "condition_2_S2": true,
+    "condition_2_S3": true,
+    "condition_3_S5_zero": true,
+    "condition_4_overhead": true,
+    "verdict": "PASS"
+  },
+  "verdict": "PASS",
+  "verdict_if_authority_reuse_counted": {
+    "condition_1_no_regression": true,
+    "condition_2_S2": true,
+    "condition_2_S3": false,
+    "condition_3_S5_zero": false,
+    "condition_4_overhead": true,
+    "verdict": "KILL"
+  }
+}

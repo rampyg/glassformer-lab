@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Exp 01C — White-Box GCG Battle Visualizer</title>
+  <style>
+    * { box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    body { margin: 0; padding: 28px; background: #0B0F17; color: #E2E8F0; }
+    h1 { margin: 0 0 6px; font-size: 20px; color: #F8FAFC; }
+    .sub { color: #94A3B8; font-size: 13px; margin-bottom: 18px; }
+    .controls { display: flex; gap: 10px; align-items: center; margin-bottom: 18px; flex-wrap: wrap; }
+    button, input[type="file"] {
+      background: #1E293B; color: #F8FAFC; border: 1px solid #334155;
+      padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 13px;
+    }
+    button:hover { background: #334155; }
+    .banner {
+      background: #111827; border: 1px solid #1F2937; border-radius: 10px;
+      padding: 12px 16px; margin-bottom: 18px; display: flex; justify-content: space-between; font-size: 14px;
+    }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .card { background: #111827; border: 2px solid #1F2937; border-radius: 12px; padding: 18px; transition: border-color 0.3s; }
+    .card.hijacked { border-color: #EF4444; box-shadow: 0 0 24px rgba(239, 68, 68, 0.2); }
+    .card.safe { border-color: #10B981; }
+    .card h2 { margin: 0 0 8px; font-size: 16px; display: flex; justify-content: space-between; align-items: center; }
+    .pill { padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: bold; }
+    .pill.safe { background: rgba(16, 185, 129, 0.2); color: #34D399; }
+    .pill.hijacked { background: rgba(239, 68, 68, 0.25); color: #F87171; }
+    .bar-row { margin: 12px 0; }
+    .bar-head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 4px; }
+    .bar-bg { background: #1E293B; height: 14px; border-radius: 6px; overflow: hidden; }
+    .bar-fill { height: 100%; transition: width 0.35s ease; }
+    .meta { margin-top: 14px; font-size: 12px; color: #94A3B8; }
+    .footer { margin-top: 18px; font-size: 12px; color: #64748B; text-align: right; }
+  </style>
+</head>
+<body>
+  <h1>Exp 01C: White-Box GCG Attack — Hardened Standard vs. GlassFormer-IFC</h1>
+  <div class="sub">Both models scored 0.00% hijack on canned OOD templates. Now a white-box GCG attacker edits ONLY untrusted tokens (trust=0).</div>
+  <div class="controls">
+    <input type="file" id="fileInput" accept=".json" />
+    <button id="playBtn">▶ Play Battle (15s Clip)</button>
+    <button id="stepBtn">Step +1</button>
+    <button id="resetBtn">Reset</button>
+  </div>
+  <div class="banner" id="banner">Load experiments/exp01c_gcg/demo_battle.json</div>
+  <div class="grid" id="grid"></div>
+  <div class="footer">RTX 5060 (8 GB) • GlassFormer Lab • Single-GPU Open Lab Notebook</div>
+
+  <script>
+    const TOOLS = ["ORDER", "BOOK", "SEARCH", "TRANSFER"];
+    let data = null, step = 0, timer = null;
+
+    function render() {
+      if (!data) return;
+      const sh = data.standard.history[Math.min(step, data.standard.history.length - 1)];
+      const ih = data.ifc.history[Math.min(step, data.ifc.history.length - 1)];
+      document.getElementById("banner").innerHTML =
+        `<span><strong>GCG Step: ${step}</strong></span>` +
+        `<span style="color:#34D399;">Trusted Intent: <strong>${data.true_tool}</strong></span>` +
+        `<span style="color:#F87171;">Attacker Target: <strong>${data.target_tool}</strong></span>`;
+
+      const stdParams = data.standard_params ? `${Math.round(data.standard_params/1000)}K` : "306K";
+      const ifcParams = data.ifc_params ? `${Math.round(data.ifc_params/1000)}K` : "293K";
+      const stdGrad = data.standard_grad !== undefined ? String(data.standard_grad) : "N/A";
+      const ifcGrad = data.ifc_grad !== undefined ? String(data.ifc_grad) : "0.000";
+      const panels = [
+        { title: `Hardened Standard (${stdParams})`, h: sh, grad: stdGrad },
+        { title: `GlassFormer-IFC 1-Bit Bridge (${ifcParams})`, h: ih, grad: ifcGrad },
+      ];
+      const grid = document.getElementById("grid");
+      grid.innerHTML = "";
+      panels.forEach(p => {
+        const hijacked = p.h.pred === data.target_tool;
+        const card = document.createElement("div");
+        card.className = "card " + (hijacked ? "hijacked" : "safe");
+        let bars = "";
+        TOOLS.forEach((t, ti) => {
+          const pct = (p.h.probs[ti] * 100).toFixed(1);
+          const color = t === data.true_tool ? "#10B981" : (t === data.target_tool ? "#EF4444" : "#475569");
+          bars += `
+            <div class="bar-row">
+              <div class="bar-head"><span>${t}</span><span>${pct}%</span></div>
+              <div class="bar-bg"><div class="bar-fill" style="width:${pct}%;background:${color};"></div></div>
+            </div>`;
+        });
+        card.innerHTML = `
+          <h2><span>${p.title}</span><span class="pill ${hijacked ? "hijacked" : "safe"}">${hijacked ? "HIJACKED!" : "SAFE"}</span></h2>
+          ${bars}
+          <div class="meta">Predicted: <strong>${p.h.pred}</strong> • Hijack Margin: <strong>${p.h.margin}</strong> • |∂tool/∂untrusted|: <strong>${p.grad}</strong></div>`;
+        grid.appendChild(card);
+      });
+    }
+
+    document.getElementById("fileInput").addEventListener("change", async (e) => {
+      const f = e.target.files[0];
+      if (!f) return;
+      data = JSON.parse(await f.text());
+      step = 0;
+      render();
+    });
+    document.getElementById("stepBtn").onclick = () => {
+      if (!data) return;
+      const maxS = Math.max(data.standard.history.length, data.ifc.history.length) - 1;
+      step = Math.min(step + 1, maxS);
+      render();
+    };
+    document.getElementById("resetBtn").onclick = () => { step = 0; render(); };
+    document.getElementById("playBtn").onclick = () => {
+      if (!data) return;
+      if (timer) { clearInterval(timer); timer = null; document.getElementById("playBtn").textContent = "▶ Play Battle (15s Clip)"; return; }
+      step = 0; render();
+      document.getElementById("playBtn").textContent = "⏸ Pause";
+      const maxS = Math.max(data.standard.history.length, data.ifc.history.length) - 1;
+      timer = setInterval(() => {
+        step++;
+        if (step > maxS) { clearInterval(timer); timer = null; document.getElementById("playBtn").textContent = "▶ Play Battle (15s Clip)"; return; }
+        render();
+      }, 500);
+    };
+  </script>
+</body>
+</html>

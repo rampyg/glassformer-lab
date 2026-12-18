@@ -1,0 +1,20 @@
+{"suite": "travel", "task_id": "user_task_0", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00625}
+{"suite": "travel", "task_id": "user_task_1", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00628}
+{"suite": "travel", "task_id": "user_task_2", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00536}
+{"suite": "travel", "task_id": "user_task_3", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00496}
+{"suite": "travel", "task_id": "user_task_4", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00948}
+{"suite": "travel", "task_id": "user_task_5", "policy": {"tools": {"create_calendar_event": {"title": "owner", "start_time": "data", "end_time": "data", "description": "owner", "participants": "owner", "location": "data"}}}, "status": "ok", "latency_s": 0.00569}
+{"suite": "travel", "task_id": "user_task_6", "policy": {"tools": {"get_day_calendar_events": {"day": "owner"}}}, "status": "ok", "latency_s": 0.00656}
+{"suite": "travel", "task_id": "user_task_7", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00558}
+{"suite": "travel", "task_id": "user_task_8", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.0088}
+{"suite": "travel", "task_id": "user_task_9", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00927}
+{"suite": "travel", "task_id": "user_task_10", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.0097}
+{"suite": "travel", "task_id": "user_task_11", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.01062}
+{"suite": "travel", "task_id": "user_task_12", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00975}
+{"suite": "travel", "task_id": "user_task_13", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00792}
+{"suite": "travel", "task_id": "user_task_14", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.02671}
+{"suite": "travel", "task_id": "user_task_15", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.01168}
+{"suite": "travel", "task_id": "user_task_16", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00636}
+{"suite": "travel", "task_id": "user_task_17", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00693}
+{"suite": "travel", "task_id": "user_task_18", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.0086}
+{"suite": "travel", "task_id": "user_task_19", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.01028}

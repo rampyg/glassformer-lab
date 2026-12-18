@@ -1,0 +1,35 @@
+seed 0: 128 readout items, 64 loss windows, started 2026-12-13T22:53:38Z
+  standard_chunked  flips 15/128 (own m0 15)  max|dlogit| 9.46  374.4s
+  renumber_chunked  flips 0/128 (own m0 0)  max|dlogit| 7.25e-05  374.4s
+  fixed             flips 11/128 (own m0 0)  max|dlogit| 9.31  567.2s
+  standard_single   flips 15/128 (own m0 15)  max|dlogit| 9.46  154.9s
+  renumber_single   flips 0/128 (own m0 0)  max|dlogit| 6.48e-05  155.5s
+  loss m=64: full 1.9021  standard 2.2060  renumber 2.2417  fixed 2.2456  deletion 2.2417
+  loss m=256: full 1.9728  standard 2.4035  renumber 2.4492  fixed 2.4210  deletion 2.4492
+  loss m=512: full 1.8660  standard 2.4801  renumber 2.5365  fixed 2.4801  deletion 2.5365
+saved seed0.json in 1305.8s
+seed 1: 128 readout items, 64 loss windows, started 2026-12-13T23:15:30Z
+  standard_chunked  flips 15/128 (own m0 15)  max|dlogit| 8.91  345.9s
+  renumber_chunked  flips 0/128 (own m0 0)  max|dlogit| 8.3e-05  345.9s
+  fixed             flips 12/128 (own m0 0)  max|dlogit| 8.53  512.1s
+  standard_single   flips 14/128 (own m0 14)  max|dlogit| 8.8  124.8s
+  renumber_single   flips 0/128 (own m0 0)  max|dlogit| 5.63e-05  149.6s
+  loss m=64: full 1.9913  standard 2.2946  renumber 2.3354  fixed 2.3271  deletion 2.3354
+  loss m=256: full 1.8885  standard 2.3583  renumber 2.3945  fixed 2.3704  deletion 2.3945
+  loss m=512: full 1.8129  standard 2.4465  renumber 2.4583  fixed 2.4465  deletion 2.4583
+saved seed1.json in 1189.0s
+seed 2: 128 readout items, 64 loss windows, started 2026-12-13T23:35:27Z
+  standard_chunked  flips 14/128 (own m0 14)  max|dlogit| 6.53  356.7s
+  renumber_chunked  flips 0/128 (own m0 0)  max|dlogit| 6.77e-05  356.7s
+  fixed             flips 9/128 (own m0 0)  max|dlogit| 5.92  561.6s
+  standard_single   flips 14/128 (own m0 14)  max|dlogit| 6.36  157.3s
+  renumber_single   flips 0/128 (own m0 0)  max|dlogit| 5.63e-05  158.9s
+  loss m=64: full 1.9857  standard 2.2486  renumber 2.2762  fixed 2.2812  deletion 2.2762
+  loss m=256: full 1.9335  standard 2.3900  renumber 2.4189  fixed 2.4083  deletion 2.4189
+  loss m=512: full 1.6985  standard 2.3000  renumber 2.3452  fixed 2.3000  deletion 2.3452
+saved seed2.json in 1291.6s
+    "renumber_flips_zero": true,
+    "loss_within_0.02_of_mask_only": false,
+    "PASS": false
+  }
+}

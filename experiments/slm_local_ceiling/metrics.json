@@ -1,0 +1,47 @@
+[
+  {
+    "preset": "100m",
+    "vocab": 32000,
+    "params": 100092672,
+    "params_m": 100.09,
+    "status": "OK",
+    "peak_vram_mb": 1971.6,
+    "tok_per_sec": 4946
+  },
+  {
+    "preset": "250m",
+    "vocab": 32000,
+    "params": 254321664,
+    "params_m": 254.32,
+    "status": "OK",
+    "peak_vram_mb": 4911.6,
+    "tok_per_sec": 2551
+  },
+  {
+    "preset": "350m",
+    "vocab": 32000,
+    "params": 376659072,
+    "params_m": 376.66,
+    "status": "OK",
+    "peak_vram_mb": 7386.1,
+    "tok_per_sec": 1837
+  },
+  {
+    "preset": "450m",
+    "vocab": 32000,
+    "params": 453899520,
+    "params_m": 453.9,
+    "status": "OK",
+    "peak_vram_mb": 8755.1,
+    "tok_per_sec": 373
+  },
+  {
+    "preset": "500m",
+    "vocab": 32000,
+    "params": 531729792,
+    "params_m": 531.73,
+    "status": "OK",
+    "peak_vram_mb": 10192.1,
+    "tok_per_sec": 146
+  }
+]

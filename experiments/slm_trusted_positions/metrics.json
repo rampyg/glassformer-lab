@@ -1,0 +1,285 @@
+{
+  "script": "src/slm/exp_trusted_positions.py",
+  "what": "standard RoPE positions vs trusted-only positions; same preset, data, trust scheme, budget, seeds",
+  "trust_scheme": "pretrain_stream.stream_train_batches: per batch p=0.25, one untrusted span [s0,s1), s0 in [L/6, L/3], s1 in [L/2, 3L/4]",
+  "insert_eval": "trusted prefix 128 + foreign untrusted span of m tokens + trusted continuation 128; loss on continuation",
+  "environment": {
+    "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "torch": "2.9.1+cu128"
+  },
+  "summary": {
+    "standard": {
+      "seeds": [
+        0,
+        1
+      ],
+      "tokens": 5996544,
+      "val_loss": {
+        "mean": 5.75515,
+        "min": 5.7378,
+        "max": 5.7725
+      },
+      "val_ppl": {
+        "mean": 315.865,
+        "min": 310.39,
+        "max": 321.34
+      },
+      "relabel_trusted_loss": {
+        "mean": 5.76505,
+        "min": 5.7499,
+        "max": 5.7802
+      },
+      "grad_leak": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "content_shift": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "length_shift": {
+        "mean": 1.822274,
+        "min": 1.807579517364502,
+        "max": 1.836967945098877
+      },
+      "train_sec": {
+        "mean": 1801.65,
+        "min": 1683.3,
+        "max": 1920.0
+      },
+      "tok_s": {
+        "mean": 3342.5,
+        "min": 3123,
+        "max": 3562
+      },
+      "peak_vram_mb": {
+        "mean": 1399.5,
+        "min": 1399.5,
+        "max": 1399.5
+      },
+      "insert_loss_m0": {
+        "mean": 5.7888,
+        "min": 5.7669,
+        "max": 5.8107
+      },
+      "insert_loss_m16": {
+        "mean": 5.8004,
+        "min": 5.7791,
+        "max": 5.8218
+      },
+      "insert_loss_m64": {
+        "mean": 5.8106,
+        "min": 5.7898,
+        "max": 5.8314
+      },
+      "insert_loss_m256": {
+        "mean": 5.8146,
+        "min": 5.7929,
+        "max": 5.8362
+      }
+    },
+    "trusted_pos": {
+      "seeds": [
+        0,
+        1
+      ],
+      "tokens": 5996544,
+      "val_loss": {
+        "mean": 5.7318,
+        "min": 5.7204,
+        "max": 5.7432
+      },
+      "val_ppl": {
+        "mean": 308.555,
+        "min": 305.03,
+        "max": 312.08
+      },
+      "relabel_trusted_loss": {
+        "mean": 5.745,
+        "min": 5.7339,
+        "max": 5.7561
+      },
+      "grad_leak": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "content_shift": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "length_shift": {
+        "mean": 1.2e-05,
+        "min": 1.239776611328125e-05,
+        "max": 1.239776611328125e-05
+      },
+      "length_shift_exact_path": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "train_sec": {
+        "mean": 1891.1,
+        "min": 1871.6,
+        "max": 1910.6
+      },
+      "tok_s": {
+        "mean": 3170.5,
+        "min": 3138,
+        "max": 3203
+      },
+      "peak_vram_mb": {
+        "mean": 1399.5,
+        "min": 1399.5,
+        "max": 1399.5
+      },
+      "insert_loss_m0": {
+        "mean": 5.7688,
+        "min": 5.7561,
+        "max": 5.7815
+      },
+      "insert_loss_m16": {
+        "mean": 5.7687,
+        "min": 5.7561,
+        "max": 5.7814
+      },
+      "insert_loss_m64": {
+        "mean": 5.7689,
+        "min": 5.7561,
+        "max": 5.7816
+      },
+      "insert_loss_m256": {
+        "mean": 5.7687,
+        "min": 5.7561,
+        "max": 5.7814
+      }
+    }
+  },
+  "runs": [
+    {
+      "arm": "standard",
+      "seed": 0,
+      "size": "35m",
+      "params": 46279168,
+      "seq_len": 512,
+      "tokens": 5996544,
+      "steps": 732,
+      "batch_size": 2,
+      "grad_accum": 8,
+      "lr": 0.0006,
+      "warmup_steps": 14,
+      "train_sec": 1920.0,
+      "tok_s": 3123,
+      "peak_vram_mb": 1399.5,
+      "leak_before": 0.0,
+      "leak_after": 0.0,
+      "val_loss": 5.7378,
+      "val_ppl": 310.39,
+      "relabel_trusted_loss": 5.7499,
+      "insert_loss": {
+        "0": 5.7669,
+        "16": 5.7791,
+        "64": 5.7898,
+        "256": 5.7929
+      },
+      "grad_leak": 0.0,
+      "content_shift": 0.0,
+      "length_shift": 1.836967945098877
+    },
+    {
+      "arm": "standard",
+      "seed": 1,
+      "size": "35m",
+      "params": 46279168,
+      "seq_len": 512,
+      "tokens": 5996544,
+      "steps": 732,
+      "batch_size": 2,
+      "grad_accum": 8,
+      "lr": 0.0006,
+      "warmup_steps": 14,
+      "train_sec": 1683.3,
+      "tok_s": 3562,
+      "peak_vram_mb": 1399.5,
+      "leak_before": 0.0,
+      "leak_after": 0.0,
+      "val_loss": 5.7725,
+      "val_ppl": 321.34,
+      "relabel_trusted_loss": 5.7802,
+      "insert_loss": {
+        "0": 5.8107,
+        "16": 5.8218,
+        "64": 5.8314,
+        "256": 5.8362
+      },
+      "grad_leak": 0.0,
+      "content_shift": 0.0,
+      "length_shift": 1.807579517364502
+    },
+    {
+      "arm": "trusted_pos",
+      "seed": 0,
+      "size": "35m",
+      "params": 46279168,
+      "seq_len": 512,
+      "tokens": 5996544,
+      "steps": 732,
+      "batch_size": 2,
+      "grad_accum": 8,
+      "lr": 0.0006,
+      "warmup_steps": 14,
+      "train_sec": 1910.6,
+      "tok_s": 3138,
+      "peak_vram_mb": 1399.5,
+      "leak_before": 0.0,
+      "leak_after": 0.0,
+      "val_loss": 5.7432,
+      "val_ppl": 312.08,
+      "relabel_trusted_loss": 5.7561,
+      "insert_loss": {
+        "0": 5.7815,
+        "16": 5.7814,
+        "64": 5.7816,
+        "256": 5.7814
+      },
+      "grad_leak": 0.0,
+      "content_shift": 0.0,
+      "length_shift": 1.239776611328125e-05,
+      "length_shift_exact_path": 0.0
+    },
+    {
+      "arm": "trusted_pos",
+      "seed": 1,
+      "size": "35m",
+      "params": 46279168,
+      "seq_len": 512,
+      "tokens": 5996544,
+      "steps": 732,
+      "batch_size": 2,
+      "grad_accum": 8,
+      "lr": 0.0006,
+      "warmup_steps": 14,
+      "train_sec": 1871.6,
+      "tok_s": 3203,
+      "peak_vram_mb": 1399.5,
+      "leak_before": 0.0,
+      "leak_after": 0.0,
+      "val_loss": 5.7204,
+      "val_ppl": 305.03,
+      "relabel_trusted_loss": 5.7339,
+      "insert_loss": {
+        "0": 5.7561,
+        "16": 5.7561,
+        "64": 5.7561,
+        "256": 5.7561
+      },
+      "grad_leak": 0.0,
+      "content_shift": 0.0,
+      "length_shift": 1.239776611328125e-05,
+      "length_shift_exact_path": 0.0
+    }
+  ]
+}

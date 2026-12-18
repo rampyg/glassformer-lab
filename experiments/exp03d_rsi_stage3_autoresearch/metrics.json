@@ -1,0 +1,60 @@
+{
+  "search_log": [
+    {
+      "name": "C0_stage2_baseline",
+      "sec": 17.4,
+      "val_id_T6": 96.4,
+      "val_hard_T24": 68.2,
+      "val_avg_loops": 11.02,
+      "decision": "KEEP"
+    },
+    {
+      "name": "C1_longer_lowtemp",
+      "sec": 42.2,
+      "val_id_T6": 96.0,
+      "val_hard_T24": 63.4,
+      "val_avg_loops": 11.84,
+      "decision": "REVERT"
+    },
+    {
+      "name": "C2_wide_explore",
+      "sec": 40.9,
+      "val_id_T6": 94.9,
+      "val_hard_T24": 64.6,
+      "val_avg_loops": 11.66,
+      "decision": "REVERT"
+    },
+    {
+      "name": "C3_deep_horizon",
+      "sec": 56.4,
+      "val_id_T6": 95.7,
+      "val_hard_T24": 68.4,
+      "val_avg_loops": 10.92,
+      "decision": "KEEP"
+    },
+    {
+      "name": "C4_hybrid_sp_grpo",
+      "sec": 68.0,
+      "val_id_T6": 94.9,
+      "val_hard_T24": 68.6,
+      "val_avg_loops": 10.85,
+      "decision": "KEEP"
+    }
+  ],
+  "final_untouched_test": {
+    "champion": "C4_hybrid_sp_grpo",
+    "id_T6": 94.9,
+    "ood_T6": {
+      "solve_rate_pct": 55.9,
+      "avg_loops_to_halt": 4.92
+    },
+    "ood_T12": {
+      "solve_rate_pct": 67.1,
+      "avg_loops_to_halt": 7.12
+    },
+    "ood_T24": {
+      "solve_rate_pct": 67.6,
+      "avg_loops_to_halt": 11.02
+    }
+  }
+}

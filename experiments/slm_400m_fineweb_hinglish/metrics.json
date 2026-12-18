@@ -1,0 +1,36 @@
+{
+  "size": "400m",
+  "params": 380494080,
+  "params_m": 380.49,
+  "data_source": "fineweb-edu (HuggingFaceFW/fineweb-edu, sample-10BT, skip 0..199) + synthetic Hinglish seed blend",
+  "vocab_size": 1536,
+  "corpus_tokens": 76666,
+  "steps": 60,
+  "elapsed_sec": 54.36,
+  "tok_per_sec": 2255,
+  "peak_vram_mb": 7321.9,
+  "leak_before": 0.0,
+  "leak_after": 0.0,
+  "loss_log": [
+    {
+      "step": 1,
+      "loss": 7.5749
+    },
+    {
+      "step": 15,
+      "loss": 6.6681
+    },
+    {
+      "step": 30,
+      "loss": 6.6248
+    },
+    {
+      "step": 45,
+      "loss": 6.6182
+    },
+    {
+      "step": 60,
+      "loss": 6.5331
+    }
+  ]
+}

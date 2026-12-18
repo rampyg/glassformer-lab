@@ -1,0 +1,74 @@
+{
+  "history": [
+    {
+      "step": 0,
+      "id_T6": 95.5,
+      "ood_T6": {
+        "solve_rate_pct": 20.4,
+        "avg_loops_to_halt": 5.58
+      },
+      "ood_T12": {
+        "solve_rate_pct": 26.1,
+        "avg_loops_to_halt": 10.12
+      },
+      "ood_T24": {
+        "solve_rate_pct": 27.1,
+        "avg_loops_to_halt": 18.91
+      }
+    },
+    {
+      "step": 60,
+      "mean_batch_reward": 0.276,
+      "id_T6": 93.2,
+      "ood_T6": {
+        "solve_rate_pct": 42.1,
+        "avg_loops_to_halt": 5.2
+      },
+      "ood_T12": {
+        "solve_rate_pct": 53.6,
+        "avg_loops_to_halt": 8.24
+      },
+      "ood_T24": {
+        "solve_rate_pct": 54.3,
+        "avg_loops_to_halt": 13.73
+      },
+      "elapsed_sec": 6.7
+    },
+    {
+      "step": 120,
+      "mean_batch_reward": 0.332,
+      "id_T6": 94.2,
+      "ood_T6": {
+        "solve_rate_pct": 46.6,
+        "avg_loops_to_halt": 5.12
+      },
+      "ood_T12": {
+        "solve_rate_pct": 59.2,
+        "avg_loops_to_halt": 7.86
+      },
+      "ood_T24": {
+        "solve_rate_pct": 59.6,
+        "avg_loops_to_halt": 12.71
+      },
+      "elapsed_sec": 13.4
+    },
+    {
+      "step": 180,
+      "mean_batch_reward": 0.5,
+      "id_T6": 96.4,
+      "ood_T6": {
+        "solve_rate_pct": 48.9,
+        "avg_loops_to_halt": 5.05
+      },
+      "ood_T12": {
+        "solve_rate_pct": 64.4,
+        "avg_loops_to_halt": 7.54
+      },
+      "ood_T24": {
+        "solve_rate_pct": 65.2,
+        "avg_loops_to_halt": 11.73
+      },
+      "elapsed_sec": 19.8
+    }
+  ]
+}

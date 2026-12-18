@@ -1,0 +1,21 @@
+{
+ "arm": "smol_zeroshot",
+ "model": "HuggingFaceTB/SmolLM2-135M",
+ "prompt_version": "v1",
+ "prompt_sha256_16": "347466346e3508bb",
+ "design_only": false,
+ "load_seconds": 2.0,
+ "n_compiles": 97,
+ "parse_status": {
+  "no_json": 83,
+  "bad_schema": 10,
+  "bad_json": 4
+ },
+ "latency_gpu_p50_s": 18.9176,
+ "latency_gpu_p95_s": 21.5246,
+ "latency_gpu_mean_s": 17.0389,
+ "vram_max_allocated_gb": 0.994,
+ "vram_max_reserved_gb": 1.214,
+ "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+ "torch": "2.9.1+cu128"
+}

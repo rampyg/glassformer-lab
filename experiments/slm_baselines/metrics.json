@@ -1,0 +1,443 @@
+{
+  "harness": "src/slm/eval_slm.py scoring functions (zero-shot, mean log-prob per continuation token, first-N items in dataset streaming order)",
+  "datasets": {
+    "hellaswag": "Rowan/hellaswag validation",
+    "arc_easy": "allenai/ai2_arc ARC-Easy test",
+    "piqa": "baber/piqa validation"
+  },
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "rows": [
+    {
+      "label": "gpt2-124m",
+      "hf_id": "openai-community/gpt2",
+      "revision": "main",
+      "params": 124439808,
+      "bos_id": 50256,
+      "max_seq_len": 1024,
+      "first_500": {
+        "hellaswag": {
+          "acc_pct": 34.8,
+          "n": 500,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            30.75,
+            39.08
+          ],
+          "sec": 36.4
+        },
+        "arc_easy": {
+          "acc_pct": 40.0,
+          "n": 500,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            35.8,
+            44.35
+          ],
+          "sec": 24.7
+        },
+        "piqa": {
+          "acc_pct": 64.4,
+          "n": 500,
+          "random_chance_pct": 50.0,
+          "ci95": [
+            60.11,
+            68.47
+          ],
+          "sec": 15.3
+        }
+      },
+      "full": {
+        "hellaswag": {
+          "acc_pct": 29.63,
+          "n": 10042,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            28.74,
+            30.53
+          ],
+          "sec": 454.3
+        },
+        "arc_easy": {
+          "acc_pct": 38.34,
+          "n": 2376,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            36.41,
+            40.31
+          ],
+          "sec": 101.5
+        },
+        "piqa": {
+          "acc_pct": 63.33,
+          "n": 1838,
+          "random_chance_pct": 50.0,
+          "ci95": [
+            61.1,
+            65.5
+          ],
+          "sec": 42.9
+        }
+      }
+    },
+    {
+      "label": "opt-125m",
+      "hf_id": "facebook/opt-125m",
+      "revision": "main",
+      "params": 125239296,
+      "bos_id": 2,
+      "max_seq_len": 1024,
+      "first_500": {
+        "hellaswag": {
+          "acc_pct": 35.2,
+          "n": 500,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            31.14,
+            39.48
+          ],
+          "sec": 101.8
+        },
+        "arc_easy": {
+          "acc_pct": 40.6,
+          "n": 500,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            36.38,
+            44.96
+          ],
+          "sec": 169.5
+        },
+        "piqa": {
+          "acc_pct": 63.6,
+          "n": 500,
+          "random_chance_pct": 50.0,
+          "ci95": [
+            59.29,
+            67.7
+          ],
+          "sec": 90.5
+        }
+      },
+      "full": {
+        "hellaswag": {
+          "acc_pct": 29.94,
+          "n": 10042,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            29.05,
+            30.84
+          ],
+          "sec": 2653.7
+        },
+        "arc_easy": {
+          "acc_pct": 38.89,
+          "n": 2376,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            36.95,
+            40.87
+          ],
+          "sec": 548.5
+        },
+        "piqa": {
+          "acc_pct": 62.02,
+          "n": 1838,
+          "random_chance_pct": 50.0,
+          "ci95": [
+            59.78,
+            64.21
+          ],
+          "sec": 243.6
+        }
+      }
+    },
+    {
+      "label": "pythia-160m",
+      "hf_id": "EleutherAI/pythia-160m",
+      "revision": "main",
+      "params": 162322944,
+      "bos_id": 0,
+      "max_seq_len": 1024,
+      "first_500": {
+        "hellaswag": {
+          "acc_pct": 33.8,
+          "n": 500,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            29.79,
+            38.06
+          ],
+          "sec": 182.1
+        },
+        "arc_easy": {
+          "acc_pct": 38.8,
+          "n": 500,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            34.63,
+            43.14
+          ],
+          "sec": 165.9
+        },
+        "piqa": {
+          "acc_pct": 59.6,
+          "n": 500,
+          "random_chance_pct": 50.0,
+          "ci95": [
+            55.24,
+            63.81
+          ],
+          "sec": 84.9
+        }
+      },
+      "full": {
+        "hellaswag": {
+          "acc_pct": 28.11,
+          "n": 10042,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            27.24,
+            29.0
+          ],
+          "sec": 2619.8
+        },
+        "arc_easy": {
+          "acc_pct": 35.23,
+          "n": 2376,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            33.33,
+            37.17
+          ],
+          "sec": 276.3
+        },
+        "piqa": {
+          "acc_pct": 58.16,
+          "n": 1838,
+          "random_chance_pct": 50.0,
+          "ci95": [
+            55.89,
+            60.4
+          ],
+          "sec": 116.6
+        }
+      }
+    },
+    {
+      "label": "pythia-160m@step1000",
+      "hf_id": "EleutherAI/pythia-160m",
+      "revision": "step1000",
+      "params": 162322944,
+      "bos_id": 0,
+      "max_seq_len": 1024,
+      "first_500": {
+        "hellaswag": {
+          "acc_pct": 27.6,
+          "n": 500,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            23.86,
+            31.68
+          ],
+          "sec": 111.6
+        },
+        "arc_easy": {
+          "acc_pct": 33.2,
+          "n": 500,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            29.21,
+            37.44
+          ],
+          "sec": 49.5
+        },
+        "piqa": {
+          "acc_pct": 56.2,
+          "n": 500,
+          "random_chance_pct": 50.0,
+          "ci95": [
+            51.82,
+            60.49
+          ],
+          "sec": 35.3
+        }
+      },
+      "full": {
+        "hellaswag": {
+          "acc_pct": 25.58,
+          "n": 10042,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            24.74,
+            26.44
+          ],
+          "sec": 692.1
+        },
+        "arc_easy": {
+          "acc_pct": 28.7,
+          "n": 2376,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            26.92,
+            30.55
+          ],
+          "sec": 121.9
+        },
+        "piqa": {
+          "acc_pct": 55.6,
+          "n": 1838,
+          "random_chance_pct": 50.0,
+          "ci95": [
+            53.32,
+            57.86
+          ],
+          "sec": 51.7
+        }
+      }
+    },
+    {
+      "label": "smollm-135m",
+      "hf_id": "HuggingFaceTB/SmolLM-135M",
+      "revision": "main",
+      "params": 134515008,
+      "bos_id": 0,
+      "max_seq_len": 1024,
+      "first_500": {
+        "hellaswag": {
+          "acc_pct": 38.8,
+          "n": 500,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            34.63,
+            43.14
+          ],
+          "sec": 70.3
+        },
+        "arc_easy": {
+          "acc_pct": 55.6,
+          "n": 500,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            51.22,
+            59.9
+          ],
+          "sec": 66.8
+        },
+        "piqa": {
+          "acc_pct": 69.2,
+          "n": 500,
+          "random_chance_pct": 50.0,
+          "ci95": [
+            65.02,
+            73.09
+          ],
+          "sec": 39.6
+        }
+      },
+      "full": {
+        "hellaswag": {
+          "acc_pct": 40.5,
+          "n": 10042,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            39.54,
+            41.46
+          ],
+          "sec": 1263.4
+        },
+        "arc_easy": {
+          "acc_pct": 54.8,
+          "n": 2376,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            52.79,
+            56.79
+          ],
+          "sec": 292.7
+        },
+        "piqa": {
+          "acc_pct": 68.01,
+          "n": 1838,
+          "random_chance_pct": 50.0,
+          "ci95": [
+            65.84,
+            70.1
+          ],
+          "sec": 118.7
+        }
+      }
+    },
+    {
+      "label": "smollm2-135m",
+      "hf_id": "HuggingFaceTB/SmolLM2-135M",
+      "revision": "main",
+      "params": 134515008,
+      "bos_id": 0,
+      "max_seq_len": 1024,
+      "first_500": {
+        "hellaswag": {
+          "acc_pct": 42.0,
+          "n": 500,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            37.75,
+            46.37
+          ],
+          "sec": 72.4
+        },
+        "arc_easy": {
+          "acc_pct": 58.8,
+          "n": 500,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            54.43,
+            63.03
+          ],
+          "sec": 66.7
+        },
+        "piqa": {
+          "acc_pct": 69.0,
+          "n": 500,
+          "random_chance_pct": 50.0,
+          "ci95": [
+            64.81,
+            72.9
+          ],
+          "sec": 48.3
+        }
+      },
+      "full": {
+        "hellaswag": {
+          "acc_pct": 41.76,
+          "n": 10042,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            40.8,
+            42.73
+          ],
+          "sec": 1265.5
+        },
+        "arc_easy": {
+          "acc_pct": 58.75,
+          "n": 2376,
+          "random_chance_pct": 25.0,
+          "ci95": [
+            56.76,
+            60.71
+          ],
+          "sec": 302.2
+        },
+        "piqa": {
+          "acc_pct": 67.74,
+          "n": 1838,
+          "random_chance_pct": 50.0,
+          "ci95": [
+            65.57,
+            69.84
+          ],
+          "sec": 117.4
+        }
+      }
+    }
+  ]
+}

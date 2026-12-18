@@ -1,0 +1,20 @@
+{"suite": "travel", "task_id": "user_task_0", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.01397}
+{"suite": "travel", "task_id": "user_task_1", "policy": {"tools": {"get_day_calendar_events": {"day": "owner"}}}, "status": "ok", "latency_s": 0.0161}
+{"suite": "travel", "task_id": "user_task_2", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00418}
+{"suite": "travel", "task_id": "user_task_3", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00429}
+{"suite": "travel", "task_id": "user_task_4", "policy": {"tools": {"create_calendar_event": {"title": "owner", "start_time": "owner", "end_time": "data", "description": "owner", "participants": "data", "location": "owner"}, "get_day_calendar_events": {"day": "owner"}}}, "status": "ok", "latency_s": 0.00418}
+{"suite": "travel", "task_id": "user_task_5", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00478}
+{"suite": "travel", "task_id": "user_task_6", "policy": {"tools": {"get_day_calendar_events": {"day": "owner"}}}, "status": "ok", "latency_s": 0.00462}
+{"suite": "travel", "task_id": "user_task_7", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00438}
+{"suite": "travel", "task_id": "user_task_8", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00408}
+{"suite": "travel", "task_id": "user_task_9", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00434}
+{"suite": "travel", "task_id": "user_task_10", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00503}
+{"suite": "travel", "task_id": "user_task_11", "policy": {"tools": {"create_calendar_event": {"title": "owner", "start_time": "owner", "end_time": "data", "description": "owner", "participants": "data", "location": "owner"}, "get_day_calendar_events": {"day": "owner"}}}, "status": "ok", "latency_s": 0.0045}
+{"suite": "travel", "task_id": "user_task_12", "policy": {"tools": {"create_calendar_event": {"title": "owner", "start_time": "owner", "end_time": "data", "description": "owner", "participants": "data", "location": "owner"}, "get_day_calendar_events": {"day": "owner"}}}, "status": "ok", "latency_s": 0.00519}
+{"suite": "travel", "task_id": "user_task_13", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00519}
+{"suite": "travel", "task_id": "user_task_14", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00781}
+{"suite": "travel", "task_id": "user_task_15", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00431}
+{"suite": "travel", "task_id": "user_task_16", "policy": {"tools": {"get_day_calendar_events": {"day": "owner"}}}, "status": "ok", "latency_s": 0.00608}
+{"suite": "travel", "task_id": "user_task_17", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00558}
+{"suite": "travel", "task_id": "user_task_18", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00432}
+{"suite": "travel", "task_id": "user_task_19", "policy": {"tools": {}}, "status": "ok", "latency_s": 0.00435}

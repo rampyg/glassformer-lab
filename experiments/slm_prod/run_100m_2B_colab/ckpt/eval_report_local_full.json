@@ -1,0 +1,27 @@
+{
+  "checkpoint": "experiments/slm_prod/run_100m_2B_colab/ckpt/latest.pt",
+  "params": 100682496,
+  "step": 30500,
+  "tokens_seen": 1998848000,
+  "eval_seq_len": 1024,
+  "fineweb_edu_val": {
+    "val_loss": 3.1224,
+    "val_ppl": 22.7
+  },
+  "hellaswag": {
+    "acc_pct": 28.25,
+    "n": 10042,
+    "random_chance_pct": 25.0
+  },
+  "arc_easy": {
+    "acc_pct": 42.89,
+    "n": 2376,
+    "random_chance_pct": 25.0
+  },
+  "piqa": {
+    "acc_pct": 61.7,
+    "n": 1838,
+    "random_chance_pct": 50.0
+  },
+  "causal_ifc_leakage": 0.0
+}

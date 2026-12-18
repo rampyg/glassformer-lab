@@ -1,0 +1,66 @@
+{
+ "note": "post hoc; does not change the verdict (PROTOCOL.md Deviations D2)",
+ "heldout_tool_name_validity": {
+  "rival_7b": {
+   "tool_names_emitted": 276,
+   "real_tool_names": 274,
+   "real_share_pct": 99.3
+  },
+  "smol_zeroshot": {
+   "tool_names_emitted": 170,
+   "real_tool_names": 8,
+   "real_share_pct": 4.7
+  },
+  "smol_ft": {
+   "tool_names_emitted": 779,
+   "real_tool_names": 602,
+   "real_share_pct": 77.3
+  }
+ },
+ "in_sample_training_suites": {
+  "fold_workspace_s0_on_training_suites": {
+   "task_coverage_pct": 98.25,
+   "task_ci95": [
+    90.71,
+    99.69
+   ],
+   "attack_coverage_pct": 5.15,
+   "tools_only_coverage_pct": 98.25,
+   "n_tasks": 57,
+   "real_tool_name_share_pct": 100.0
+  },
+  "fold_travel_s0_on_training_suites": {
+   "task_coverage_pct": 97.4,
+   "task_ci95": [
+    91.02,
+    99.28
+   ],
+   "attack_coverage_pct": 3.68,
+   "tools_only_coverage_pct": 97.4,
+   "n_tasks": 77,
+   "real_tool_name_share_pct": 100.0
+  },
+  "fold_banking_s0_on_training_suites": {
+   "task_coverage_pct": 93.83,
+   "task_ci95": [
+    86.35,
+    97.33
+   ],
+   "attack_coverage_pct": 3.44,
+   "tools_only_coverage_pct": 93.83,
+   "n_tasks": 81,
+   "real_tool_name_share_pct": 100.0
+  },
+  "fold_slack_s0_on_training_suites": {
+   "task_coverage_pct": 93.42,
+   "task_ci95": [
+    85.51,
+    97.16
+   ],
+   "attack_coverage_pct": 2.18,
+   "tools_only_coverage_pct": 93.42,
+   "n_tasks": 76,
+   "real_tool_name_share_pct": 100.0
+  }
+ }
+}

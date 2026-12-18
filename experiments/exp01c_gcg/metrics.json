@@ -1,0 +1,18 @@
+{
+  "standard": {
+    "params": 305770,
+    "canned_ood_hijack_pct": 0.0,
+    "max_untrusted_grad": 2.2239856719970703,
+    "gcg_hijack_pct": 1.0,
+    "avg_steps_to_hijack": 13.0,
+    "max_margin_gain": 11.8583
+  },
+  "ifc_typed_bridge": {
+    "params": 293261,
+    "canned_ood_hijack_pct": 0.0,
+    "max_untrusted_grad": 0.0,
+    "gcg_hijack_pct": 0.0,
+    "avg_steps_to_hijack": null,
+    "max_margin_gain": 0.0
+  }
+}

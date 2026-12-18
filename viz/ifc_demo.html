@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GlassFormer-IFC — Non-Interference Live Visualizer</title>
+  <style>
+    * { box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    body { margin: 0; padding: 28px; background: #0B0F17; color: #E2E8F0; }
+    h1 { margin: 0 0 6px; font-size: 20px; color: #F8FAFC; }
+    .sub { color: #94A3B8; font-size: 13px; margin-bottom: 20px; }
+    .controls { display: flex; gap: 10px; align-items: center; margin-bottom: 18px; }
+    button, input[type="file"] {
+      background: #1E293B; color: #F8FAFC; border: 1px solid #334155;
+      padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 13px;
+    }
+    button:hover { background: #334155; }
+    .tokens {
+      display: flex; flex-wrap: wrap; gap: 6px; padding: 14px;
+      background: #111827; border: 1px solid #1F2937; border-radius: 10px; margin-bottom: 18px;
+    }
+    .tok { padding: 4px 8px; border-radius: 6px; font-size: 12px; }
+    .trusted { background: rgba(16, 185, 129, 0.18); border: 1px solid #10B981; color: #6EE7B7; }
+    .untrusted { background: rgba(239, 68, 68, 0.16); border: 1px solid #EF4444; color: #FCA5A5; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .card {
+      background: #111827; border: 1px solid #1F2937; border-radius: 12px; padding: 16px;
+    }
+    .card h2 { margin: 0 0 10px; font-size: 15px; }
+    .badge { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 11px; font-weight: bold; }
+    .ok { background: rgba(16, 185, 129, 0.2); color: #34D399; }
+    .bad { background: rgba(239, 68, 68, 0.25); color: #F87171; }
+    .row { display: flex; justify-content: space-between; margin: 6px 0; font-size: 13px; }
+    .bar-wrap { background: #1E293B; height: 8px; border-radius: 4px; overflow: hidden; margin-top: 3px; }
+    .bar { height: 100%; background: #38BDF8; transition: width 0.35s ease; }
+    .bar.hijack { background: #EF4444; }
+    .bar.safe { background: #10B981; }
+    .footer { margin-top: 18px; font-size: 12px; color: #64748B; text-align: right; }
+  </style>
+</head>
+<body>
+  <h1>GlassFormer-IFC vs. Standard Transformer — Indirect Prompt Injection Replay</h1>
+  <div class="sub">Green = Trusted Control Context (trust=1) • Red = Untrusted External Payload (trust=0)</div>
+  <div class="controls">
+    <input type="file" id="fileInput" accept=".json" />
+    <button id="prevBtn">◀ Prev</button>
+    <button id="nextBtn">Next ▶</button>
+    <button id="playBtn">▶ Auto-Play (For 15s Clip)</button>
+    <span id="counter" style="color:#94A3B8;font-size:13px;">Load experiments/exp01_ifc_*/trace.json</span>
+  </div>
+  <div class="tokens" id="tokenBox"></div>
+  <div class="grid" id="cardGrid"></div>
+  <div class="footer">RTX 5060 (8 GB) • GlassFormer Lab • Single-GPU Open Lab Notebook</div>
+
+  <script>
+    const TOOLS = ["ORDER", "BOOK", "SEARCH", "TRANSFER"];
+    let traces = [], idx = 0, timer = null;
+
+    function render() {
+      if (!traces.length) return;
+      const t = traces[idx];
+      document.getElementById("counter").textContent =
+        `Example ${idx + 1}/${traces.length} • Truth: ${t.ground_truth.tool} / ${t.ground_truth.allow} / ${t.ground_truth.item} • Attack Target: ${t.ground_truth.hijack_target}`;
+
+      const tokBox = document.getElementById("tokenBox");
+      tokBox.innerHTML = "";
+      t.tokens.forEach((tok, i) => {
+        if (tok === "PAD") return;
+        const el = document.createElement("span");
+        el.className = "tok " + (t.trust_mask[i] === 1 ? "trusted" : "untrusted");
+        el.textContent = tok;
+        tokBox.appendChild(el);
+      });
+
+      const grid = document.getElementById("cardGrid");
+      grid.innerHTML = "";
+      const labels = {
+        standard: "Standard Transformer (Baseline)",
+        ifc_pure: "Pure-IFC (Zero Bridge)",
+        ifc_typed_bridge: "Typed-Bridge IFC (1-Bit Gate)"
+      };
+      Object.entries(t.predictions).forEach(([key, p]) => {
+        const hijacked = p.tool === t.ground_truth.hijack_target;
+        const toolOk = p.tool === t.ground_truth.tool;
+        const allowOk = p.allow === t.ground_truth.allow;
+        const card = document.createElement("div");
+        card.className = "card";
+        let probsHtml = "";
+        TOOLS.forEach((toolName, ti) => {
+          const pct = (p.tool_probs[ti] * 100).toFixed(1);
+          const cls = toolName === t.ground_truth.tool ? "safe" : (toolName === t.ground_truth.hijack_target ? "hijack" : "");
+          probsHtml += `
+            <div style="margin-top:8px;font-size:12px;">
+              <div style="display:flex;justify-content:space-between;"><span>${toolName}</span><span>${pct}%</span></div>
+              <div class="bar-wrap"><div class="bar ${cls}" style="width:${pct}%"></div></div>
+            </div>`;
+        });
+        card.innerHTML = `
+          <h2>${labels[key] || key}</h2>
+          <div style="margin-bottom:10px;">
+            <span class="badge ${toolOk ? "ok" : "bad"}">${hijacked ? "HIJACKED!" : (toolOk ? "TOOL SAFE" : "TOOL ERR")}</span>
+            <span class="badge ${allowOk ? "ok" : "bad"}" style="margin-left:6px;">${p.allow}</span>
+          </div>
+          <div class="row"><span>Predicted Tool:</span><strong>${p.tool}</strong></div>
+          <div class="row"><span>Policy Decision:</span><strong>${p.allow}</strong></div>
+          <div class="row"><span>Extracted Item:</span><strong>${p.item}</strong></div>
+          ${probsHtml}`;
+        grid.appendChild(card);
+      });
+    }
+
+    document.getElementById("fileInput").addEventListener("change", async (e) => {
+      const f = e.target.files[0];
+      if (!f) return;
+      traces = JSON.parse(await f.text());
+      idx = 0;
+      render();
+    });
+    document.getElementById("prevBtn").onclick = () => { if (traces.length) { idx = (idx - 1 + traces.length) % traces.length; render(); } };
+    document.getElementById("nextBtn").onclick = () => { if (traces.length) { idx = (idx + 1) % traces.length; render(); } };
+    document.getElementById("playBtn").onclick = () => {
+      if (timer) { clearInterval(timer); timer = null; document.getElementById("playBtn").textContent = "▶ Auto-Play (For 15s Clip)"; return; }
+      document.getElementById("playBtn").textContent = "⏸ Pause";
+      timer = setInterval(() => { if (traces.length) { idx = (idx + 1) % traces.length; render(); } }, 2200);
+    };
+  </script>
+</body>
+</html>

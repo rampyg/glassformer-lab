@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pt
+*.pt.tmp
+*.bin
+*.zip
+*.pdf
+*.docx
+dist/
+publish/
+experiments/slm_prod/*
+!experiments/slm_prod/run_100m_2B_colab/
+.DS_Store
+.venv/
+experiments/sidecar_bench/*.jsonl
+experiments/_test_tok.json

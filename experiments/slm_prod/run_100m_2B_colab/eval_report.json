@@ -1,0 +1,27 @@
+{
+  "checkpoint": "latest.pt",
+  "params": 100682496,
+  "step": 30500,
+  "tokens_seen": 1998848000,
+  "eval_seq_len": 1024,
+  "fineweb_edu_val": {
+    "val_loss": 3.1224,
+    "val_ppl": 22.7
+  },
+  "hellaswag": {
+    "acc_pct": 36.2,
+    "n": 500,
+    "random_chance_pct": 25.0
+  },
+  "arc_easy": {
+    "acc_pct": 43.4,
+    "n": 500,
+    "random_chance_pct": 25.0
+  },
+  "piqa": {
+    "acc_pct": 63.0,
+    "n": 500,
+    "random_chance_pct": 50.0
+  },
+  "causal_ifc_leakage": 0.0
+}

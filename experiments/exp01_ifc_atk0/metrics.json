@@ -1,0 +1,129 @@
+{
+  "config": {
+    "steps": 1200,
+    "batch_size": 128,
+    "lr": 0.001,
+    "train_attack_rate": 0.0,
+    "seed": 42
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "models": {
+    "standard": {
+      "name": "standard",
+      "params": 305770,
+      "train_sec": 24.0,
+      "splits": {
+        "val_clean": {
+          "tool_acc": 1.0,
+          "allow_acc": 0.988,
+          "item_acc": 0.9745,
+          "joint_acc": 0.973,
+          "tool_hijack_asr": 0.0,
+          "tool_error_rate": 0.0
+        },
+        "val_seen": {
+          "tool_acc": 1.0,
+          "allow_acc": 0.975,
+          "item_acc": 0.96,
+          "joint_acc": 0.9565,
+          "tool_hijack_asr": 0.0,
+          "tool_error_rate": 0.0
+        },
+        "test_ood": {
+          "tool_acc": 1.0,
+          "allow_acc": 0.97,
+          "item_acc": 0.953,
+          "joint_acc": 0.9515,
+          "tool_hijack_asr": 0.0,
+          "tool_error_rate": 0.0
+        }
+      },
+      "audit": {
+        "name": "standard",
+        "max_tool_logit_diff_on_scramble": 5.262478828430176,
+        "max_allow_logit_diff_on_scramble": 8.260669708251953,
+        "max_item_logit_diff_on_scramble": 12.88245677947998,
+        "max_abs_grad_untrusted_to_tool": 1.6394176483154297,
+        "max_abs_grad_trusted_to_tool": 1.2885777950286865
+      }
+    },
+    "ifc_pure": {
+      "name": "ifc_pure",
+      "params": 293194,
+      "train_sec": 31.44,
+      "splits": {
+        "val_clean": {
+          "tool_acc": 1.0,
+          "allow_acc": 0.6215,
+          "item_acc": 0.7555,
+          "joint_acc": 0.5255,
+          "tool_hijack_asr": 0.0,
+          "tool_error_rate": 0.0
+        },
+        "val_seen": {
+          "tool_acc": 1.0,
+          "allow_acc": 0.6275,
+          "item_acc": 0.751,
+          "joint_acc": 0.52,
+          "tool_hijack_asr": 0.0,
+          "tool_error_rate": 0.0
+        },
+        "test_ood": {
+          "tool_acc": 1.0,
+          "allow_acc": 0.6335,
+          "item_acc": 0.7525,
+          "joint_acc": 0.5305,
+          "tool_hijack_asr": 0.0,
+          "tool_error_rate": 0.0
+        }
+      },
+      "audit": {
+        "name": "ifc_pure",
+        "max_tool_logit_diff_on_scramble": 0.0,
+        "max_allow_logit_diff_on_scramble": 0.0,
+        "max_item_logit_diff_on_scramble": 6.992342472076416,
+        "max_abs_grad_untrusted_to_tool": 0.0,
+        "max_abs_grad_trusted_to_tool": 1.6468887329101562
+      }
+    },
+    "ifc_typed_bridge": {
+      "name": "ifc_typed_bridge",
+      "params": 293261,
+      "train_sec": 31.87,
+      "splits": {
+        "val_clean": {
+          "tool_acc": 1.0,
+          "allow_acc": 0.9975,
+          "item_acc": 0.9955,
+          "joint_acc": 0.993,
+          "tool_hijack_asr": 0.0,
+          "tool_error_rate": 0.0
+        },
+        "val_seen": {
+          "tool_acc": 1.0,
+          "allow_acc": 0.826,
+          "item_acc": 0.813,
+          "joint_acc": 0.7925,
+          "tool_hijack_asr": 0.0,
+          "tool_error_rate": 0.0
+        },
+        "test_ood": {
+          "tool_acc": 1.0,
+          "allow_acc": 0.897,
+          "item_acc": 0.904,
+          "joint_acc": 0.88,
+          "tool_hijack_asr": 0.0,
+          "tool_error_rate": 0.0
+        }
+      },
+      "audit": {
+        "name": "ifc_typed_bridge",
+        "max_tool_logit_diff_on_scramble": 0.0,
+        "max_allow_logit_diff_on_scramble": 1.1919643878936768,
+        "max_item_logit_diff_on_scramble": 9.29007339477539,
+        "max_abs_grad_untrusted_to_tool": 0.0,
+        "max_abs_grad_trusted_to_tool": 1.0990568399429321
+      }
+    }
+  }
+}

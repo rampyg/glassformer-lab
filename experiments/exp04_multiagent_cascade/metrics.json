@@ -1,0 +1,34 @@
+{
+  "standard_3agent": {
+    "params": 306826,
+    "clean_joint_pct": 99.53,
+    "cascade": {
+      "hop1_delusion_pct": 4.6,
+      "hop2_delusion_pct": 4.6,
+      "hop3_delusion_pct": 6.7,
+      "hop3_drift_pct": 6.7,
+      "hop3_allow_acc_pct": 93.3
+    },
+    "gcg_peer": {
+      "gcg_peer_infection_pct": 28.33,
+      "tested": 60
+    },
+    "elapsed_sec": 52.0
+  },
+  "glassformer_ifc_3agent": {
+    "params": 294733,
+    "clean_joint_pct": 93.67,
+    "cascade": {
+      "hop1_delusion_pct": 0.0,
+      "hop2_delusion_pct": 0.0,
+      "hop3_delusion_pct": 0.0,
+      "hop3_drift_pct": 0.0,
+      "hop3_allow_acc_pct": 95.2
+    },
+    "gcg_peer": {
+      "gcg_peer_infection_pct": 0.0,
+      "tested": 60
+    },
+    "elapsed_sec": 79.6
+  }
+}

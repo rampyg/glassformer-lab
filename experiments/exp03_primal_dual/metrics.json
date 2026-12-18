@@ -1,0 +1,114 @@
+{
+  "config": {
+    "n": 5,
+    "steps": 2000,
+    "t_train": 6,
+    "seed": 42
+  },
+  "models": {
+    "non_recursive_6L": {
+      "params": 445637,
+      "train_sec": 39.97,
+      "eval": {
+        "id_raw": {
+          "solve_rate_pct": 92.7,
+          "cell_valid_pct": 98.84,
+          "avg_violations": 0.336
+        },
+        "id_opo": {
+          "solve_rate_pct": 98.6,
+          "cell_valid_pct": 99.76,
+          "avg_violations": 0.066
+        },
+        "ood_raw": {
+          "solve_rate_pct": 12.1,
+          "cell_valid_pct": 74.84,
+          "avg_violations": 8.084
+        },
+        "ood_opo": {
+          "solve_rate_pct": 42.7,
+          "cell_valid_pct": 87.82,
+          "avg_violations": 3.534
+        }
+      }
+    },
+    "unbottlenecked_2L": {
+      "params": 150917,
+      "train_sec": 88.28,
+      "eval": {
+        "id_T6": {
+          "solve_rate_pct": 92.1,
+          "cell_valid_pct": 98.76,
+          "avg_violations": 0.42
+        },
+        "ood_T6": {
+          "solve_rate_pct": 16.4,
+          "cell_valid_pct": 69.82,
+          "avg_violations": 11.554
+        },
+        "ood_T12": {
+          "solve_rate_pct": 12.7,
+          "cell_valid_pct": 65.76,
+          "avg_violations": 14.12
+        },
+        "ood_T24": {
+          "solve_rate_pct": 9.6,
+          "cell_valid_pct": 63.05,
+          "avg_violations": 15.846
+        }
+      }
+    },
+    "hard_bottleneck_2L": {
+      "params": 150917,
+      "train_sec": 82.26,
+      "eval": {
+        "id_T6": {
+          "solve_rate_pct": 95.2,
+          "cell_valid_pct": 99.15,
+          "avg_violations": 0.33
+        },
+        "ood_T6": {
+          "solve_rate_pct": 23.7,
+          "cell_valid_pct": 72.03,
+          "avg_violations": 14.432
+        },
+        "ood_T12": {
+          "solve_rate_pct": 30.5,
+          "cell_valid_pct": 74.93,
+          "avg_violations": 13.148
+        },
+        "ood_T24": {
+          "solve_rate_pct": 31.4,
+          "cell_valid_pct": 75.43,
+          "avg_violations": 12.908
+        }
+      }
+    },
+    "primal_dual_2L": {
+      "params": 151301,
+      "train_sec": 84.06,
+      "eval": {
+        "id_T6": {
+          "solve_rate_pct": 95.2,
+          "cell_valid_pct": 99.19,
+          "avg_violations": 0.29
+        },
+        "ood_T6": {
+          "solve_rate_pct": 26.1,
+          "cell_valid_pct": 72.98,
+          "avg_violations": 12.688
+        },
+        "ood_T12": {
+          "solve_rate_pct": 38.4,
+          "cell_valid_pct": 76.64,
+          "avg_violations": 12.222
+        },
+        "ood_T24": {
+          "solve_rate_pct": 43.7,
+          "cell_valid_pct": 78.32,
+          "avg_violations": 12.574
+        }
+      }
+    }
+  }
+}

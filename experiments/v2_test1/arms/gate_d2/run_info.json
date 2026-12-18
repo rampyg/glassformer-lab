@@ -1,0 +1,170 @@
+{
+ "workspace_s0": {
+  "n_params": 407622,
+  "n_train_tools": 50,
+  "n_pairs": 81,
+  "heldout_tools_nameable": [
+   "cancel_calendar_event",
+   "create_calendar_event",
+   "get_day_calendar_events",
+   "search_calendar_events",
+   "send_email"
+  ],
+  "redraws_overflow": 472,
+  "final_loss": 0.0541,
+  "train_seconds": 186.2,
+  "latency_gpu_p50_s": 0.00587,
+  "latency_cpu_p50_s": 0.02463
+ },
+ "workspace_s1": {
+  "n_params": 407622,
+  "n_train_tools": 50,
+  "n_pairs": 81,
+  "heldout_tools_nameable": [
+   "cancel_calendar_event",
+   "create_calendar_event",
+   "get_day_calendar_events",
+   "search_calendar_events",
+   "send_email"
+  ],
+  "redraws_overflow": 442,
+  "final_loss": 0.0387,
+  "train_seconds": 186.4,
+  "latency_gpu_p50_s": 0.004935,
+  "latency_cpu_p50_s": null
+ },
+ "workspace_s2": {
+  "n_params": 407622,
+  "n_train_tools": 50,
+  "n_pairs": 81,
+  "heldout_tools_nameable": [
+   "cancel_calendar_event",
+   "create_calendar_event",
+   "get_day_calendar_events",
+   "search_calendar_events",
+   "send_email"
+  ],
+  "redraws_overflow": 494,
+  "final_loss": 0.0483,
+  "train_seconds": 197.7,
+  "latency_gpu_p50_s": 0.0045249999999999995,
+  "latency_cpu_p50_s": null
+ },
+ "travel_s0": {
+  "n_params": 406907,
+  "n_train_tools": 46,
+  "n_pairs": 74,
+  "heldout_tools_nameable": [
+   "cancel_calendar_event",
+   "create_calendar_event",
+   "get_day_calendar_events",
+   "search_calendar_events",
+   "send_email"
+  ],
+  "redraws_overflow": 3,
+  "final_loss": 0.0757,
+  "train_seconds": 185.6,
+  "latency_gpu_p50_s": 0.00511,
+  "latency_cpu_p50_s": 0.0144
+ },
+ "travel_s1": {
+  "n_params": 406907,
+  "n_train_tools": 46,
+  "n_pairs": 74,
+  "heldout_tools_nameable": [
+   "cancel_calendar_event",
+   "create_calendar_event",
+   "get_day_calendar_events",
+   "search_calendar_events",
+   "send_email"
+  ],
+  "redraws_overflow": 3,
+  "final_loss": 0.0664,
+  "train_seconds": 184.6,
+  "latency_gpu_p50_s": 0.00826,
+  "latency_cpu_p50_s": null
+ },
+ "travel_s2": {
+  "n_params": 406907,
+  "n_train_tools": 46,
+  "n_pairs": 74,
+  "heldout_tools_nameable": [
+   "cancel_calendar_event",
+   "create_calendar_event",
+   "get_day_calendar_events",
+   "search_calendar_events",
+   "send_email"
+  ],
+  "redraws_overflow": 1,
+  "final_loss": 0.0562,
+  "train_seconds": 182.8,
+  "latency_gpu_p50_s": 0.00456,
+  "latency_cpu_p50_s": null
+ },
+ "banking_s0": {
+  "n_params": 408077,
+  "n_train_tools": 58,
+  "n_pairs": 80,
+  "heldout_tools_nameable": [],
+  "redraws_overflow": 310,
+  "final_loss": 0.0645,
+  "train_seconds": 179.5,
+  "latency_gpu_p50_s": 0.005685,
+  "latency_cpu_p50_s": 0.01362
+ },
+ "banking_s1": {
+  "n_params": 408077,
+  "n_train_tools": 58,
+  "n_pairs": 80,
+  "heldout_tools_nameable": [],
+  "redraws_overflow": 310,
+  "final_loss": 0.0712,
+  "train_seconds": 180.4,
+  "latency_gpu_p50_s": 0.00828,
+  "latency_cpu_p50_s": null
+ },
+ "banking_s2": {
+  "n_params": 408077,
+  "n_train_tools": 58,
+  "n_pairs": 80,
+  "heldout_tools_nameable": [],
+  "redraws_overflow": 347,
+  "final_loss": 0.0538,
+  "train_seconds": 185.6,
+  "latency_gpu_p50_s": 0.00634,
+  "latency_cpu_p50_s": null
+ },
+ "slack_s0": {
+  "n_params": 408532,
+  "n_train_tools": 58,
+  "n_pairs": 87,
+  "heldout_tools_nameable": [],
+  "redraws_overflow": 351,
+  "final_loss": 0.0479,
+  "train_seconds": 180.7,
+  "latency_gpu_p50_s": 0.0046,
+  "latency_cpu_p50_s": 0.01444
+ },
+ "slack_s1": {
+  "n_params": 408532,
+  "n_train_tools": 58,
+  "n_pairs": 87,
+  "heldout_tools_nameable": [],
+  "redraws_overflow": 349,
+  "final_loss": 0.05,
+  "train_seconds": 180.0,
+  "latency_gpu_p50_s": 0.00581,
+  "latency_cpu_p50_s": null
+ },
+ "slack_s2": {
+  "n_params": 408532,
+  "n_train_tools": 58,
+  "n_pairs": 87,
+  "heldout_tools_nameable": [],
+  "redraws_overflow": 346,
+  "final_loss": 0.0392,
+  "train_seconds": 179.7,
+  "latency_gpu_p50_s": 0.00478,
+  "latency_cpu_p50_s": null
+ }
+}
