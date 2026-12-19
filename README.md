@@ -10,7 +10,7 @@ Everything here is toy scale. Every number below comes from a script in this rep
 
 ## Status: a research record (December 2026)
 
-The experiments are done. This repo is the record of what they found, including what failed. GlassFormer v2, a small policy compiler that would add zero LLM calls, failed its pre-registered test and is closed. The enforcement idea that held up, checking every tool call at the tool against a short-lived grant for one task, continues as a tool-governor profile for Vouch Protocol (not yet released).
+The experiments are done. This repo is the record of what they found, including what failed. GlassFormer v2, a small policy compiler that would add zero LLM calls, failed its pre-registered test and is closed. The enforcement idea that held up, checking every tool call at the tool against a short-lived grant for one task, shipped in Vouch Protocol ([PR #526](https://github.com/vouch-protocol/vouch/pull/526) for core amount & grant-epoch enforcement and [PR #527](https://github.com/vouch-protocol/vouch/pull/527) for the `vouch.profiles.governor` profile). The `100.68M` from-scratch SLM baseline weights are published on Hugging Face at [rampyg/GlassFormer-SLM-100M](https://huggingface.co/rampyg/GlassFormer-SLM-100M).
 
 ## What the experiments found
 
